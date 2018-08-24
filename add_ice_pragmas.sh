@@ -7,7 +7,7 @@ do
 	dirstr=${vars[0]}
 	loopstr=${vars[1]}
 	cd $dirstr
-	loopfile=${loopstr%%.vec}_loop.c
+	loopfile=${loopstr%%.vec}_loop.c.preproc.c
 	sed -i 's/pragma scop/pragma @ICE loop=scop/g' ${loopfile}
 	sed -i '/pragma endscop/d' ${loopfile}
 	echo $dirstr $loopfile Done!
