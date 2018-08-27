@@ -1,0 +1,16 @@
+processing_output_20180826_13.txt.final final_pluto_compile_runs_gcc.txt
+Lines Read 822
+ice file read!
+Reaging pluto file
+Found 398 NotFound 1125
+Dict 822
+Sorting
+('TSVC/default/default/extractedLoops./tsc.c_s232_line2046_', <__main__.result object at 0x10916b8d0>)
+Data ready, stats for all data 821 821
+Locus minX: 0 maxX: 820 lenX: 821 lenY: 821 minY: 0.260253484572 maxY: 7.93247595072 median: 1.02951399353 avg: 1.15360592058
+Pluto minX: 0 maxX: 819 lenX: 397 lenY: 397 minY: 0.0451394970936 maxY: 7.77939025229 median: 0.996187855274 avg: 1.05300475295
+Intersection: 397 Locus faster in: 316
+Data with Speedup above 1.05
+Locus minX: 0 maxX: 820 lenX: 360 lenY: 360 minY: 0.260253484572 maxY: 7.93247595072 median: 1.16781419141 avg: 1.39780771448
+Pluto minX: 0 maxX: 819 lenX: 170 lenY: 170 minY: 0.225626757588 maxY: 7.77939025229 median: 1.03984885502 avg: 1.28506894754
+Loops optimized above 1.05 Locus: 360 Pluto 170 Intersection: 170 Locus faster in: 129
