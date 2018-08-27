@@ -7,4 +7,4 @@ grep -h "Starting\.\.\.\|Result metric for original\|Final Best\|Done!" run1_p* 
 # remove cases that do not have a Done!
 sed -e "s/^Starting.*Starting/Starting/" ${basenameout}.step2 > ${basenameout}.step3
 # Select the fields
-awk '(NF >= 27) && ($27 != "inf"){print $2 " " $3 " " $13 ": " $14 " " $26  " " $27 " " $28 " " $29 " " $30 " " $31  " "}' ${basenameout}.step3 > ${basenameout}.step4
+awk '(NF >= 27) && ($27 != "inf"){print $2 " " $3 " " $13 ": " $14 " " $26  " " $27 " " $28 " " $29 " " $30 " " $31  " "}' ${basenameout}.step3 > ${basenameout}.final
