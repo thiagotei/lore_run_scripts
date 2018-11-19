@@ -7,8 +7,8 @@ BENCHDIRS=`ls -1 $BASE_DIR`
 
 for bdir in $BENCHDIRS;
 do
-	echo "Starting" $bdir "..."
 	[ ! -d ${BASE_DIR}/$bdir ] && continue
+	echo "Starting" $bdir "..."
 	mkdir $bdir
 	cd $bdir
 	for i in `find ${BASE_DIR}/${bdir} -name extractedLoops`;

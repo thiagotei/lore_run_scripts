@@ -2,7 +2,11 @@
 BASE_DIR=`pwd` #"."
 BENCHDIRS=`ls -1 $BASE_DIR`
 #BENCHDIRS=ALPBench
+#BENCHDIRS=NPB
+#BENCHDIRS="opencv_kernels polybench scimark2 spec2000 spec2006 TSVC"
+echo $BENCHDIRS being assesed!
 
+trap "exit" INT
 for bdir in $BENCHDIRS;
 do
 	if [ -d $bdir ]
@@ -16,25 +20,41 @@ do
 			#for file in `ls -1 ${loopsdir}/*_main.c`;
 			for file in `ls -1 *_main.c`;
 			do
-				#echo $file
 				filebase=${file%%_main.c}
-				make clean ${filebase}.vec &> /dev/null
+				filebasepreprocp=${filebase}_loop.c.preproc.c
+				filebasepreprocpICE=${filebase}_loop.c.preproc_ice.c
+				cp -v $filebasepreprocp $filebasepreprocpICE
+				path=`pwd`
+				resstr="${path} ${file}" 
+				#echo -n "${path} ${file} YESpluto"
+				echo "Compiling version"
+				make clean ${filebase}.vec &>> ${BASE_DIR}/make_results.txt  #/dev/null
 				if [ $? -eq 0 ]
 				then
-					echo "${file} YES compiles!"
-					pwd
-					echo ./${filebase}".vec ../input 10"
+					#echo -n " YEScompiles! "
+					resstr=${resstr}" YEScompiles! "
+					bincmd="./${filebase}.vec ../input 10"
 					#ls -la *.vec
-					./${filebase}.vec ../input 10
+					#./${filebase}.vec ../input 10
+					echo "Running version"
+					bufres=$(${bincmd}) # | awk '/min/{getline; print $3}`
 					if [ $? -eq 0 ]
 					then
-						echo ${filebase}" YES runs!"
+						#echo $bufres
+						#meanvalue=`echo ${bufres} | awk '/min/{getline; print $3}' `
+						meanvalue=`echo ${bufres} | awk '{print $(NF-2)}' `
+						#echo -n " YESruns! meanexectime: ${meanvalue}"
+						resstr=${resstr}" YESruns! meanexectime: ${meanvalue}"
 					else
-						echo "${filebase} NO runs!"
+						#echo -n " NOruns!"
+						resstr=${resstr}" NOruns!"
 					fi
 				else
-					echo "${file} NO compiles!"
+					#echo -n " NOcompiles!"
+					resstr=${resstr}" NOcompiles!"
 				fi
+				#echo " "
+				echo $resstr
 			done
 			cd $BASE_DIR/$bdir
 		done
