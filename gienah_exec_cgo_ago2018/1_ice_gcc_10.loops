@@ -1,0 +1,11 @@
+/home/tteixei2/benchmarks/libraries/default/twolame/extractedLoops ./psycho_4.c_psycho_4_init_line210.vec 231262
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_z_solve_line2967.vec 5287165
+/home/tteixei2/benchmarks/polybench/4.1/linear-algebra-kernels-2mm/extractedLoops ./2mm.c_kernel_2mm_line96.vec 2447472590
+/home/tteixei2/benchmarks/scimark2/default/default/extractedLoops ./kernel.c_kernel_measureSparseMatMult_line145.vec 45847
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s4117_line4978.vec 62057
+/home/tteixei2/benchmarks/spec2006/v1.1/435.gromacs/extractedLoops ./mdatom.c_init_mdatoms_line208.vec 130410
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s244_line2277.vec 97219
+/home/tteixei2/benchmarks/netlib/default/whetstone/extractedLoops ./whetstone.c_main_line268.vec 3070524990
+/home/tteixei2/benchmarks/Kernels/SERIAL/Transpose/extractedLoops ./transpose.c_main_line141.vec 8777191
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s1221_line1962.vec 22037
+

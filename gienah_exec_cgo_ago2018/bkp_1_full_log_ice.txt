@@ -1,0 +1,995 @@
+'mytiming.py' -> '/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops/mytiming.py'
+'scop.locus' -> '/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops/scop.locus'
+Starting... /home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_x_solve_line2474_loop.c.preproc.c ./sp.c_x_solve_line2474.vec
+/home/tteixei2/thiago/ice-personal/ice-locus-opentuner.py -f ./sp.c_x_solve_line2474_loop.c.preproc.c -t scop.locus -o suffix --search --ntests 7 --tfunc mytiming.py:getTimingMatMul --suffixinfo sp.c_x_solve_line2474
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS __init__: Number of tests: 7
+[     0s]    INFO icelib.ice run: Reading and Parsing ./sp.c_x_solve_line2474_loop.c.preproc.c 
+[     0s]    INFO icelib.ice run: Parsed file ./sp.c_x_solve_line2474_loop.c.preproc.c
+[     0s]    INFO icelib.ice run: Building and running the original...
+[     0s]    INFO icelib.ice run: Result metric for original 2883346.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertOptUni: Search space size: 13824
+[     0s]   DEBUG opentuner.search.technique desired_configuration: RandomNelderMead: creating generator
+[     0s]   DEBUG opentuner.search.simplextechniques main_generator: initial points
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=12, cfg=75
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 12 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 75 -> 21: permorder = [0, 2, 1, 3], 36: indexT1 = 1, 42: T1fac = 16, 65: indexUAJ = 1, 71: UAJfac = 2, 86: OrBlock = 2, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 75 -> 21: permorder = [0, 2, 1, 3], 36: indexT1 = 1, 42: T1fac = 16, 65: indexUAJ = 1, 71: UAJfac = 2, 86: OrBlock = 2, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 16 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 16 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 75
+[     0s]    INFO Interpreter interpreter: comb 75
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   ERROR CodeGen: local variable 'ret' referenced before assignment
+[     0s]   ERROR CodeGen genCode: local variable 'ret' referenced before assignment
+[     0s] WARNING CodeGen: Failed opt - Unavailable - on file - ./sp.c_x_solve_line2474_loop.c.preproc.c - at annotation - scop.
+[     0s] WARNING CodeGen genCode: Failed opt - Unavailable - on file - ./sp.c_x_solve_line2474_loop.c.preproc.c - at annotation - scop.
+[     0s]   ERROR icelib.tools.search.opentunertoolLOCUS: local variable 'ret' referenced before assignment
+[     0s]   ERROR icelib.tools.search.opentunertoolLOCUS compile_and_run: local variable 'ret' referenced before assignment
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=11, cfg=75, time=inf, accuracy=nan, collection_cost=0.03)
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=13, cfg=81
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 13 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 81 -> 21: permorder = [1, 0, 3, 2], 36: indexT1 = 1, 42: T1fac = 2, 65: indexUAJ = 2, 71: UAJfac = 4, 86: OrBlock = 2, 97: OptionalStmt = True, 110: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 81 -> 21: permorder = [1, 0, 3, 2], 36: indexT1 = 1, 42: T1fac = 2, 65: indexUAJ = 2, 71: UAJfac = 4, 86: OrBlock = 2, 97: OptionalStmt = True, 110: UNfac = 2
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 2 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 2 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 2 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 2 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 2 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 2 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 81
+[     0s]    INFO Interpreter interpreter: comb 81
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   ERROR CodeGen: local variable 'ret' referenced before assignment
+[     0s]   ERROR CodeGen genCode: local variable 'ret' referenced before assignment
+[     0s] WARNING CodeGen: Failed opt - Unavailable - on file - ./sp.c_x_solve_line2474_loop.c.preproc.c - at annotation - scop.
+[     0s] WARNING CodeGen genCode: Failed opt - Unavailable - on file - ./sp.c_x_solve_line2474_loop.c.preproc.c - at annotation - scop.
+[     0s]   ERROR icelib.tools.search.opentunertoolLOCUS: local variable 'ret' referenced before assignment
+[     0s]   ERROR icelib.tools.search.opentunertoolLOCUS compile_and_run: local variable 'ret' referenced before assignment
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=12, cfg=81, time=inf, accuracy=nan, collection_cost=0.03)
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=14, cfg=111
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 14 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 111 -> 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 111 -> 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 111
+[     0s]    INFO Interpreter interpreter: comb 111
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLori.UnrollAndJam in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLori.UnrollAndJam
+[     0s]   DEBUG RoseLori __init__: UnrollAndJam
+[     0s]   DEBUG RoseUiuc __init__: RoseClassBaseFactor
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]   DEBUG RoseUiuc apply: start
+[     0s]   DEBUG RoseUiuc readContent: Init ./sp.c_x_solve_line2474_loop.c.preproc.c .dep .
+[     0s] WARNING RoseUiuc: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING RoseUiuc readContent: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]   DEBUG RoseUiuc transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-111-0-UnrollAndJam.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-111-0-UnrollAndJam.c
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	std:
+[ICE/LoriUnrollAndJamUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Legality: 1
+Legal!
+[ICE/LoriUnrollAndJamUIUC/unrollandjam] For loop 3 4
+Unroll-jammed at level 3 with factor 4
+[ICE/LoriUnrollAndJamUIUC] end
+
+-----
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	error:
+Expression is not evaluatable
+loopLoriUnrollAndJam[66176] 0.18135s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriUnrollAndJam[66176] 0.18140s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66176] 0.18144s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriUnrollAndJam[66176] 0.18146s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66176] 0.22122s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriUnrollAndJam[66176] 0.22125s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriUnrollAndJam[66176] 0.22126s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriUnrollAndJam[66176] 0.22127s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriUnrollAndJam[66176] 0.22127s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriUnrollAndJam[66176] 0.22128s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriUnrollAndJam[66176] 0.22129s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriUnrollAndJam[66176] 0.22130s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriUnrollAndJam[66176] 0.22131s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriUnrollAndJam[66176] 0.22131s rose[WARN ]:         }
+loopLoriUnrollAndJam[66176] 0.22132s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriUnrollAndJam[66176] 0.22133s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriUnrollAndJam[66176] 0.22134s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriUnrollAndJam[66176] 0.22136s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffefe44150>, [(<pycparser.c_ast.Compound object at 0x7fffefee2ea8>, <pycparser.c_ast.For object at 0x7fffefe8c5f0>), (<pycparser.c_ast.Compound object at 0x7fffefedda70>, <pycparser.c_ast.For object at 0x7fffefe8c6b0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffefe44150>, [(<pycparser.c_ast.Compound object at 0x7fffefee2ea8>, <pycparser.c_ast.For object at 0x7fffefe8c5f0>), (<pycparser.c_ast.Compound object at 0x7fffefedda70>, <pycparser.c_ast.For object at 0x7fffefe8c6b0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Unroll in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Unroll
+[     0s]   DEBUG RoseLori __init__: LoriUnroll
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-111-1-Unroll.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-111-1-Unroll.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriUnrollUIUC]...
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC] end
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG Interpreter interpreter: Globe scope { scop: <class 'icelib.frontend.optlang.locus.locusast.CodeRegDef'> .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0844dd0> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff080a790> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803c90> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803dd0> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]    INFO CodeGen: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen: end
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Building...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: make clean; make ./sp.c_x_solve_line2474.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Running...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: ./sp.c_x_solve_line2474.vec ../input 10
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff07f3320>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Output:
+ f.p. array rhs: -11891929.321306
+
+Scalar m: 3
+Scalar k: 63
+Scalar j: 63
+Scalar i2: 2
+Scalar i1: 1
+Scalar i: -1
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+2982925	3085449	3000624	2991487	28766	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Run cfg_id: 111 time: 3000624.0 cc: X cfg: 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 111 time: 3000624.0 cc: X cfg: 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=13, cfg=111, time=3000624.0000, accuracy=nan, collection_cost=3.81)
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=15, cfg=112
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 15 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 112 -> 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 112 -> 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 112
+[     0s]    INFO Interpreter interpreter: comb 112
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLori.UnrollAndJam in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLori.UnrollAndJam
+[     0s]   DEBUG RoseLori __init__: UnrollAndJam
+[     0s]   DEBUG RoseUiuc __init__: RoseClassBaseFactor
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]   DEBUG RoseUiuc apply: start
+[     0s]   DEBUG RoseUiuc readContent: Init ./sp.c_x_solve_line2474_loop.c.preproc.c .dep .
+[     0s] WARNING RoseUiuc: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING RoseUiuc readContent: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]   DEBUG RoseUiuc transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-112-0-UnrollAndJam.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-112-0-UnrollAndJam.c
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	std:
+[ICE/LoriUnrollAndJamUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Legality: 1
+Legal!
+[ICE/LoriUnrollAndJamUIUC/unrollandjam] For loop 3 4
+Unroll-jammed at level 3 with factor 4
+[ICE/LoriUnrollAndJamUIUC] end
+
+-----
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	error:
+Expression is not evaluatable
+loopLoriUnrollAndJam[66290] 0.18283s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriUnrollAndJam[66290] 0.18288s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66290] 0.18292s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriUnrollAndJam[66290] 0.18293s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66290] 0.22289s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriUnrollAndJam[66290] 0.22293s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriUnrollAndJam[66290] 0.22294s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriUnrollAndJam[66290] 0.22294s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriUnrollAndJam[66290] 0.22295s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriUnrollAndJam[66290] 0.22295s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriUnrollAndJam[66290] 0.22296s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriUnrollAndJam[66290] 0.22297s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriUnrollAndJam[66290] 0.22298s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriUnrollAndJam[66290] 0.22299s rose[WARN ]:         }
+loopLoriUnrollAndJam[66290] 0.22300s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriUnrollAndJam[66290] 0.22300s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriUnrollAndJam[66290] 0.22301s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriUnrollAndJam[66290] 0.22304s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffef4ecf50>, [(<pycparser.c_ast.Compound object at 0x7fffef4d5ef0>, <pycparser.c_ast.For object at 0x7fffef4c6dd0>), (<pycparser.c_ast.Compound object at 0x7fffef47f3b0>, <pycparser.c_ast.For object at 0x7fffef4c6e90>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Distribute in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Distribute
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDistribute/loopLoriDistribute ./tmp-sp.c_x_solve_line2474-comb-112-1-Distribute.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDistribute/loopLoriDistribute ./tmp-sp.c_x_solve_line2474-comb-112-1-Distribute.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriDistributeUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody @ICE loop=scop
+inspectBottomUpFunctionBody uiuc_loridistribute 1
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Number of disjoint_sets: 1
+NO distribute called!
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody @ICE loop=scop
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+inspectBottomUpFunctionBody uiuc_loridistribute 1
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Number of disjoint_sets: 4
+Going for distribution!
+[ICE/LoriDistributeUIUC/distribute] For loop 1 4
+Distributed a loop into 4 loops
+[ICE/LoriDistributeUIUC] end
+
+-----
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	error:
+loopLoriDistribute[66294] 0.21449s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriDistribute[66294] 0.21455s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriDistribute[66294] 0.21507s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriDistribute[66294] 0.21511s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriDistribute[66294] 0.23893s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriDistribute[66294] 0.23897s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriDistribute[66294] 0.23898s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriDistribute[66294] 0.23899s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriDistribute[66294] 0.23899s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriDistribute[66294] 0.23900s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriDistribute[66294] 0.23901s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriDistribute[66294] 0.23902s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriDistribute[66294] 0.23902s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriDistribute[66294] 0.23903s rose[WARN ]:         }
+loopLoriDistribute[66294] 0.23904s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriDistribute[66294] 0.23905s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriDistribute[66294] 0.23905s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriDistribute[66294] 0.66113s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffef498f90>, [(<pycparser.c_ast.Compound object at 0x7fffefd20dd0>, <pycparser.c_ast.For object at 0x7fffefcf5dd0>), (<pycparser.c_ast.Compound object at 0x7fffefd20dd0>, <pycparser.c_ast.For object at 0x7fffefcf5e30>), (<pycparser.c_ast.Compound object at 0x7fffefd20dd0>, <pycparser.c_ast.For object at 0x7fffefcf5e90>), (<pycparser.c_ast.Compound object at 0x7fffefd20dd0>, <pycparser.c_ast.For object at 0x7fffefcf5ef0>), (<pycparser.c_ast.Compound object at 0x7fffefd0eb00>, <pycparser.c_ast.For object at 0x7fffefcf5fb0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Unroll in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Unroll
+[     0s]   DEBUG RoseLori __init__: LoriUnroll
+[     0s]    INFO LocusAST: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-112-2-Unroll.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-112-2-Unroll.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriUnrollUIUC]...
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC] end
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG Interpreter interpreter: Globe scope { scop: <class 'icelib.frontend.optlang.locus.locusast.CodeRegDef'> .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0844dd0> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff080a790> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803c90> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803dd0> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]    INFO CodeGen: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen: end
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Building...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: make clean; make ./sp.c_x_solve_line2474.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Running...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: ./sp.c_x_solve_line2474.vec ../input 10
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff07f3320>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Output:
+ f.p. array rhs: -11891929.321306
+
+Scalar m: 3
+Scalar k: 63
+Scalar j: 63
+Scalar i2: 2
+Scalar i1: 1
+Scalar i: -1
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+2936532	2968683	2960340	2954132	29625	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Run cfg_id: 112 time: 2960340.0 cc: X cfg: 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 112 time: 2960340.0 cc: X cfg: 21: permorder = [1, 2, 0, 3], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=14, cfg=112, time=2960340.0000, accuracy=nan, collection_cost=4.55)
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=16, cfg=76
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 16 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 76 -> 21: permorder = [3, 2, 0, 1], 36: indexT1 = 3, 42: T1fac = 8, 65: indexUAJ = 1, 71: UAJfac = 2, 86: OrBlock = 0, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 76 -> 21: permorder = [3, 2, 0, 1], 36: indexT1 = 3, 42: T1fac = 8, 65: indexUAJ = 1, 71: UAJfac = 2, 86: OrBlock = 0, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 3 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 3 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 8 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 8 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 76
+[     0s]    INFO Interpreter interpreter: comb 76
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffefd24ed0>, [(<pycparser.c_ast.Compound object at 0x7fffef3e1098>, <pycparser.c_ast.For object at 0x7fffefd2afb0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffefd24ed0>, [(<pycparser.c_ast.Compound object at 0x7fffef3e1098>, <pycparser.c_ast.For object at 0x7fffefd2afb0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Unroll in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Unroll
+[     0s]   DEBUG RoseLori __init__: LoriUnroll
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-76-0-Unroll.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-76-0-Unroll.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriUnrollUIUC]...
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC] end
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG Interpreter interpreter: Globe scope { scop: <class 'icelib.frontend.optlang.locus.locusast.CodeRegDef'> .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0844dd0> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff080a790> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff080aed0> - scope { T1fac: <type 'NoneType'>, indexT1: <type 'NoneType'> .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803050> - scope { T1fac: <type 'NoneType'>, indexT1: <type 'NoneType'> .
+[     0s]    INFO CodeGen: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen: end
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Building...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: make clean; make ./sp.c_x_solve_line2474.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Running...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: ./sp.c_x_solve_line2474.vec ../input 10
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff07f3320>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Output:
+ f.p. array rhs: -11891929.321306
+
+Scalar m: 3
+Scalar k: 63
+Scalar j: 63
+Scalar i2: 2
+Scalar i1: 1
+Scalar i: -1
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+3003559	3073982	3030550	3030634	20487	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Run cfg_id: 76 time: 3030550.0 cc: X cfg: 21: permorder = [3, 2, 0, 1], 36: indexT1 = 3, 42: T1fac = 8, 65: indexUAJ = 1, 71: UAJfac = 2, 86: OrBlock = 0, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 76 time: 3030550.0 cc: X cfg: 21: permorder = [3, 2, 0, 1], 36: indexT1 = 3, 42: T1fac = 8, 65: indexUAJ = 1, 71: UAJfac = 2, 86: OrBlock = 0, 97: OptionalStmt = False, 110: UNfac = 4
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=15, cfg=76, time=3030550.0000, accuracy=nan, collection_cost=3.28)
+[     0s]    INFO opentuner.search.plugin.DisplayPlugin: tests=5, best {'21': [1, 2, 0, 3], '42': 4, '36': 1, '110': 4, '71': 4, '86': 1, '97': True, '65': 3}, cost time=2960340.0000, found by UniformGreedyMutation
+[     0s]    INFO opentuner.search.plugin.DisplayPlugin display: tests=5, best {'21': [1, 2, 0, 3], '42': 4, '36': 1, '110': 4, '71': 4, '86': 1, '97': True, '65': 3}, cost time=2960340.0000, found by UniformGreedyMutation
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=18, cfg=113
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 18 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 113 -> 21: permorder = [0, 1, 3, 2], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 113 -> 21: permorder = [0, 1, 3, 2], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 1 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 113
+[     0s]    INFO Interpreter interpreter: comb 113
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLori.UnrollAndJam in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLori.UnrollAndJam
+[     0s]   DEBUG RoseLori __init__: UnrollAndJam
+[     0s]   DEBUG RoseUiuc __init__: RoseClassBaseFactor
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]   DEBUG RoseUiuc apply: start
+[     0s]   DEBUG RoseUiuc readContent: Init ./sp.c_x_solve_line2474_loop.c.preproc.c .dep .
+[     0s] WARNING RoseUiuc: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING RoseUiuc readContent: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]   DEBUG RoseUiuc transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-113-0-UnrollAndJam.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-113-0-UnrollAndJam.c
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	std:
+[ICE/LoriUnrollAndJamUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Legality: 1
+Legal!
+[ICE/LoriUnrollAndJamUIUC/unrollandjam] For loop 3 4
+Unroll-jammed at level 3 with factor 4
+[ICE/LoriUnrollAndJamUIUC] end
+
+-----
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	error:
+Expression is not evaluatable
+loopLoriUnrollAndJam[66510] 0.18603s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriUnrollAndJam[66510] 0.18608s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66510] 0.18612s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriUnrollAndJam[66510] 0.18613s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66510] 0.22690s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriUnrollAndJam[66510] 0.22694s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriUnrollAndJam[66510] 0.22694s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriUnrollAndJam[66510] 0.22695s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriUnrollAndJam[66510] 0.22696s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriUnrollAndJam[66510] 0.22696s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriUnrollAndJam[66510] 0.22697s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriUnrollAndJam[66510] 0.22698s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriUnrollAndJam[66510] 0.22698s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriUnrollAndJam[66510] 0.22699s rose[WARN ]:         }
+loopLoriUnrollAndJam[66510] 0.22700s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriUnrollAndJam[66510] 0.22701s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriUnrollAndJam[66510] 0.22701s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriUnrollAndJam[66510] 0.22704s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffef3d5b10>, [(<pycparser.c_ast.Compound object at 0x7fffef349908>, <pycparser.c_ast.For object at 0x7fffef3bd470>), (<pycparser.c_ast.Compound object at 0x7fffef345f38>, <pycparser.c_ast.For object at 0x7fffef3bd530>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Distribute in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Distribute
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDistribute/loopLoriDistribute ./tmp-sp.c_x_solve_line2474-comb-113-1-Distribute.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDistribute/loopLoriDistribute ./tmp-sp.c_x_solve_line2474-comb-113-1-Distribute.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriDistributeUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody @ICE loop=scop
+inspectBottomUpFunctionBody uiuc_loridistribute 1
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Number of disjoint_sets: 1
+NO distribute called!
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody @ICE loop=scop
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+inspectBottomUpFunctionBody uiuc_loridistribute 1
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Number of disjoint_sets: 4
+Going for distribution!
+[ICE/LoriDistributeUIUC/distribute] For loop 1 4
+Distributed a loop into 4 loops
+[ICE/LoriDistributeUIUC] end
+
+-----
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	error:
+loopLoriDistribute[66514] 0.21608s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriDistribute[66514] 0.21613s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriDistribute[66514] 0.21667s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriDistribute[66514] 0.21670s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriDistribute[66514] 0.24089s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriDistribute[66514] 0.24093s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriDistribute[66514] 0.24094s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriDistribute[66514] 0.24095s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriDistribute[66514] 0.24095s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriDistribute[66514] 0.24096s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriDistribute[66514] 0.24097s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriDistribute[66514] 0.24098s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriDistribute[66514] 0.24098s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriDistribute[66514] 0.24099s rose[WARN ]:         }
+loopLoriDistribute[66514] 0.24100s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriDistribute[66514] 0.24101s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriDistribute[66514] 0.24101s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriDistribute[66514] 0.65922s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffef366d50>, [(<pycparser.c_ast.Compound object at 0x7fffef2f0488>, <pycparser.c_ast.For object at 0x7fffef3942f0>), (<pycparser.c_ast.Compound object at 0x7fffef2f0488>, <pycparser.c_ast.For object at 0x7fffef394350>), (<pycparser.c_ast.Compound object at 0x7fffef2f0488>, <pycparser.c_ast.For object at 0x7fffef3943b0>), (<pycparser.c_ast.Compound object at 0x7fffef2f0488>, <pycparser.c_ast.For object at 0x7fffef394410>), (<pycparser.c_ast.Compound object at 0x7fffef2f77e8>, <pycparser.c_ast.For object at 0x7fffef3944d0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Unroll in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Unroll
+[     0s]   DEBUG RoseLori __init__: LoriUnroll
+[     0s]    INFO LocusAST: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-113-2-Unroll.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-113-2-Unroll.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriUnrollUIUC]...
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC] end
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG Interpreter interpreter: Globe scope { scop: <class 'icelib.frontend.optlang.locus.locusast.CodeRegDef'> .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0844dd0> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff080a790> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803c90> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803dd0> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]    INFO CodeGen: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen: end
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Building...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: make clean; make ./sp.c_x_solve_line2474.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Running...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: ./sp.c_x_solve_line2474.vec ../input 10
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff07f3320>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Output:
+ f.p. array rhs: -11891929.321306
+
+Scalar m: 3
+Scalar k: 63
+Scalar j: 63
+Scalar i2: 2
+Scalar i1: 1
+Scalar i: -1
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+2902598	2931442	2912579	2910322	9254	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Run cfg_id: 113 time: 2912579.0 cc: X cfg: 21: permorder = [0, 1, 3, 2], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 113 time: 2912579.0 cc: X cfg: 21: permorder = [0, 1, 3, 2], 36: indexT1 = 1, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=16, cfg=113, time=2912579.0000, accuracy=nan, collection_cost=4.56)
+[     0s]   DEBUG opentuner.search.driver run_generation_techniques: desired result id=19, cfg=114
+[     0s]   DEBUG opentuner.measurement.driver run_desired_result: running desired result 19 on input 3
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: cfg_id: 114 -> 21: permorder = [0, 1, 3, 2], 36: indexT1 = 3, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: cfg_id: 114 -> 21: permorder = [0, 1, 3, 2], 36: indexT1 = 3, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO LocusOptimizer: Cfg node 36 = 3 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 36 = 3 VALID in range: 1 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 65 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 42 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 71 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 110 = 4 VALID in range: 2 .. 8 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]   DEBUG CodeGen genCode: found space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]   DEBUG CodeGen genCode: optimizing space scop in ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO Interpreter: comb 114
+[     0s]    INFO Interpreter interpreter: comb 114
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.IsPerfectLoopNest in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.IsPerfectLoopNest
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.query.IsPerfectLoopNest'> .
+[     0s]   DEBUG Query apply: IsPerfectLoopNest returns False.
+[     0s]   DEBUG LocusAST execute: FuncCall ret: False
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLori.UnrollAndJam in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLori.UnrollAndJam
+[     0s]   DEBUG RoseLori __init__: UnrollAndJam
+[     0s]   DEBUG RoseUiuc __init__: RoseClassBaseFactor
+[     0s]    INFO LocusAST: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s]   DEBUG RoseUiuc apply: start
+[     0s]   DEBUG RoseUiuc readContent: Init ./sp.c_x_solve_line2474_loop.c.preproc.c .dep .
+[     0s] WARNING RoseUiuc: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING RoseUiuc readContent: File - ./sp.c_x_solve_line2474_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]   DEBUG RoseUiuc transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-114-0-UnrollAndJam.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnrollAndJam/loopLoriUnrollAndJam  ./tmp-sp.c_x_solve_line2474-comb-114-0-UnrollAndJam.c
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	std:
+[ICE/LoriUnrollAndJamUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Legality: 1
+Legal!
+[ICE/LoriUnrollAndJamUIUC/unrollandjam] For loop 3 4
+Unroll-jammed at level 3 with factor 4
+[ICE/LoriUnrollAndJamUIUC] end
+
+-----
+[     0s]   DEBUG RoseUiuc transform: result of runnning:
+	error:
+Expression is not evaluatable
+loopLoriUnrollAndJam[66623] 0.18669s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriUnrollAndJam[66623] 0.18674s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66623] 0.18677s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriUnrollAndJam[66623] 0.18679s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriUnrollAndJam[66623] 0.22624s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriUnrollAndJam[66623] 0.22627s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriUnrollAndJam[66623] 0.22627s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriUnrollAndJam[66623] 0.22628s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriUnrollAndJam[66623] 0.22629s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriUnrollAndJam[66623] 0.22629s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriUnrollAndJam[66623] 0.22630s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriUnrollAndJam[66623] 0.22631s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriUnrollAndJam[66623] 0.22631s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriUnrollAndJam[66623] 0.22632s rose[WARN ]:         }
+loopLoriUnrollAndJam[66623] 0.22633s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriUnrollAndJam[66623] 0.22633s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriUnrollAndJam[66623] 0.22634s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriUnrollAndJam[66623] 0.22637s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7ffff7f506d0>, [(<pycparser.c_ast.Compound object at 0x7fffef4e6f80>, <pycparser.c_ast.For object at 0x7fffefd2ad70>), (<pycparser.c_ast.Compound object at 0x7fffef4d6098>, <pycparser.c_ast.For object at 0x7fffefd2acb0>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Distribute in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Distribute
+[     0s]    INFO LocusAST: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDistribute/loopLoriDistribute ./tmp-sp.c_x_solve_line2474-comb-114-1-Distribute.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDistribute/loopLoriDistribute ./tmp-sp.c_x_solve_line2474-comb-114-1-Distribute.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriDistributeUIUC]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody @ICE loop=scop
+inspectBottomUpFunctionBody uiuc_loridistribute 1
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Number of disjoint_sets: 1
+NO distribute called!
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody @ICE loop=scop
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+inspectBottomUpFunctionBody uiuc_loridistribute 1
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+Number of disjoint_sets: 4
+Going for distribution!
+[ICE/LoriDistributeUIUC/distribute] For loop 1 4
+Distributed a loop into 4 loops
+[ICE/LoriDistributeUIUC] end
+
+-----
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	error:
+loopLoriDistribute[66627] 0.21329s rose[WARN ]: attribute "ScopStmt" does not implement attribute_class_name
+loopLoriDistribute[66627] 0.21334s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriDistribute[66627] 0.21385s rose[WARN ]: attribute "ScopFor" does not implement attribute_class_name
+loopLoriDistribute[66627] 0.21387s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) virtual copy function did not copy the attribute (unknown ownership)
+loopLoriDistribute[66627] 0.23688s rose[WARN ]: attribute "ScopStmt" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+loopLoriDistribute[66627] 0.23691s rose[WARN ]:     This attribute's class should include a definition for the virtual
+loopLoriDistribute[66627] 0.23692s rose[WARN ]:     "getOwnershipPolicy" based on the intention the author had for how
+loopLoriDistribute[66627] 0.23693s rose[WARN ]:     memory is managed for this attribute type.  If the author intended
+loopLoriDistribute[66627] 0.23693s rose[WARN ]:     attribute memory to be managed by ROSE's AstAttributeMechanism, then
+loopLoriDistribute[66627] 0.23694s rose[WARN ]:     the following definition should be added to the attribute's class:
+loopLoriDistribute[66627] 0.23694s rose[WARN ]:         virtual AstAttribute::OwnershipPolicy
+loopLoriDistribute[66627] 0.23695s rose[WARN ]:         getOwnershipPolicy() const ROSE_OVERRIDE {
+loopLoriDistribute[66627] 0.23696s rose[WARN ]:             return CONTAINER_OWNERSHIP;
+loopLoriDistribute[66627] 0.23697s rose[WARN ]:         }
+loopLoriDistribute[66627] 0.23697s rose[WARN ]:     and the attribute should not be explicitly deleted by the attribute
+loopLoriDistribute[66627] 0.23698s rose[WARN ]:     creator or any users of the attribute. See documentation for
+loopLoriDistribute[66627] 0.23699s rose[WARN ]:     AstAttribute::getOwnershipPolicy for details.
+loopLoriDistribute[66627] 0.63301s rose[WARN ]: attribute "ScopFor" of unknown type (AstAttribute::attribute_class_name not overridden) ownership is unknown and possibly leaked
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG LocusAST execute: FuncCall Not found Query.ListInnerLoops in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this Query.ListInnerLoops
+[     0s]    INFO LocusAST: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]   DEBUG LocusAST execute: FuncCall ret: (<icelib.frontend.srccode.cparser.coderegion.CodeRegion object at 0x7fffef366510>, [(<pycparser.c_ast.Compound object at 0x7fffefdc5518>, <pycparser.c_ast.For object at 0x7fffef3bc830>), (<pycparser.c_ast.Compound object at 0x7fffefdc5518>, <pycparser.c_ast.For object at 0x7fffef3bc890>), (<pycparser.c_ast.Compound object at 0x7fffefdc5518>, <pycparser.c_ast.For object at 0x7fffef3bc8f0>), (<pycparser.c_ast.Compound object at 0x7fffefdc5518>, <pycparser.c_ast.For object at 0x7fffef3bc950>), (<pycparser.c_ast.Compound object at 0x7fffefda0ab8>, <pycparser.c_ast.For object at 0x7fffef3bca10>)])
+[     0s]   DEBUG LocusAST execute: FuncCall Not found RoseLoriRef.Unroll in scope, assuming optimization.
+[     0s]   DEBUG LocusAST execute: Need to call this RoseLoriRef.Unroll
+[     0s]   DEBUG RoseLori __init__: LoriUnroll
+[     0s]    INFO LocusAST: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]   DEBUG RoseLoriRef apply: start
+[     0s]   DEBUG RoseLoriRef transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-114-2-Unroll.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriUnroll/loopLoriUnroll ./tmp-sp.c_x_solve_line2474-comb-114-2-Unroll.c
+[     0s]   DEBUG RoseLoriRef transform: result of runnning:
+	std:
+[ICE/LoriUnrollUIUC]...
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC/unroll] For loop 4
+[ICE/LoriUnrollUIUC] end
+
+-----
+[     0s]   DEBUG LocusAST execute: FuncCall ret: None
+[     0s]   DEBUG Interpreter interpreter: Globe scope { scop: <class 'icelib.frontend.optlang.locus.locusast.CodeRegDef'> .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0844dd0> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff080a790> - scope { perfect: False, innerloops: <type 'tuple'>, dep: 4, permorder: <type 'NoneType'>, leninner: 2, looporder: <class 'icelib.frontend.optlang.locus.locusast.ListMaker'>, UNfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803c90> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]   DEBUG Interpreter interpreter: <icelib.frontend.optlang.locus.locusast.Block object at 0x7ffff0803dd0> - scope { indexUAJ: 3, UAJfac: 4 .
+[     0s]    INFO CodeGen: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./sp.c_x_solve_line2474_loop.c.preproc.c.
+[     0s]    INFO CodeGen: end
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Building...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: make clean; make ./sp.c_x_solve_line2474.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Running...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cmd: ./sp.c_x_solve_line2474.vec ../input 10
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff07f3320>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Output:
+ f.p. array rhs: -11891929.321306
+
+Scalar m: 3
+Scalar k: 63
+Scalar j: 63
+Scalar i2: 2
+Scalar i1: 1
+Scalar i: -1
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+2846302	2874857	2856719	2853408	10122	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Run cfg_id: 114 time: 2856719.0 cc: X cfg: 21: permorder = [0, 1, 3, 2], 36: indexT1 = 3, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 114 time: 2856719.0 cc: X cfg: 21: permorder = [0, 1, 3, 2], 36: indexT1 = 3, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]   DEBUG opentuner.measurement.driver report_result: Result(id=17, cfg=114, time=2856719.0000, accuracy=nan, collection_cost=4.60)
+[     0s]    INFO opentuner.search.plugin.DisplayPlugin: tests=7, best {'21': [0, 1, 3, 2], '42': 4, '36': 3, '110': 4, '71': 4, '86': 1, '97': True, '65': 3}, cost time=2856719.0000, found by UniformGreedyMutation
+[     0s]    INFO opentuner.search.plugin.DisplayPlugin display: tests=7, best {'21': [0, 1, 3, 2], '42': 4, '36': 3, '110': 4, '71': 4, '86': 1, '97': True, '65': 3}, cost time=2856719.0000, found by UniformGreedyMutation
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: Final config: 21: permorder = [0, 1, 3, 2], 36: indexT1 = 3, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS save_final_config: Final config: 21: permorder = [0, 1, 3, 2], 36: indexT1 = 3, 42: T1fac = 4, 65: indexUAJ = 3, 71: UAJfac = 4, 86: OrBlock = 1, 97: OptionalStmt = True, 110: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: {97: True, 36: 3, 65: 3, 71: 4, 42: 4, 110: 4, 21: [0, 1, 3, 2], 86: 1}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS save_final_config: {97: True, 36: 3, 65: 3, 71: 4, 42: 4, 110: 4, 21: [0, 1, 3, 2], 86: 1}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO GenLocus: start
+[     0s]    INFO GenLocus searchmode: start
+[     0s]   DEBUG GenLocus searchmode: end
+[     0s]    INFO icelib.ice: Generated Locus with the best variant in ./best_sp.c_x_solve_line2474_scop.locus.
+[     0s]    INFO icelib.ice run: Generated Locus with the best variant in ./best_sp.c_x_solve_line2474_scop.locus.
+21: permorder, 36: indexT1, 42: T1fac, 65: indexUAJ, 71: UAJfac, 86: OrBlock, 97: OptionalStmt, 110: UNfac
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_x_solve_line2474_loop.c.preproc.c Done!

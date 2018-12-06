@@ -1,0 +1,10 @@
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/CG/extractedLoops ./cg.c_main_line271.vec 33289
+/home/tteixei2/benchmarks/polybench/4.1/linear-algebra-blas-syrk/extractedLoops ./syrk.c_kernel_syrk_line83.vec 4024371625
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s1279_line3034.vec 60701
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s256_line2595.vec 2985913
+/home/tteixei2/benchmarks/polybench/4.1/medley-nussinov/extractedLoops ./nussinov.c_kernel_nussinov_line86.vec 34127335104
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_z_solve_line2931.vec 7878726
+/home/tteixei2/benchmarks/mediabench/default/h264dec-ldecod/extractedLoops ./mbuffer.c_compute_colocated_line3709.vec 71411
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/UA-SNU/extractedLoops ./precond.c_setuppc_line87.vec 478887
+/home/tteixei2/benchmarks/Kernels/SERIAL/Nstream/extractedLoops ./nstream.c_checkTRIADresults_line263.vec 4865787
+/home/tteixei2/benchmarks/spec2000/v1.3/183.equake/extractedLoops ./quake.c_mem_init_line1504.vec 66358

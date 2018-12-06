@@ -1,0 +1,10 @@
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s341_line4083.vec 68639
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s422_line4378.vec 75772
+/home/tteixei2/benchmarks/libraries/default/twolame/extractedLoops ./psycho_3.c_psycho_3_init_add_db_line206.vec 403215
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s221_line1937.vec 151522
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_x_solve_line2351.vec 90623
+/home/tteixei2/benchmarks/FreeBench/default/pifft/extractedLoops ./fftsg.c_bitrv2conj_line984.vec 10450727
+/home/tteixei2/benchmarks/GitApps/default/mozjpeg/extractedLoops ./jcdctmgr.c_quantize_trellis_line1008.vec 253331344569203
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s321_line3917.vec 201835
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s13110_line3789.vec 109964
+/home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_vsumr_line5308.vec 75714

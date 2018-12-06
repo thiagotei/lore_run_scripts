@@ -1,0 +1,385 @@
+Starting... /home/tteixei2/benchmarks/libraries/default/twolame/extractedLoops ./psycho_4.c_psycho_4_init_line210_loop.c.preproc.c ./psycho_4.c_psycho_4_init_line210.vec
+[     0s]    INFO icelib.ice run: Result metric for original 231358.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 1 time: 246255.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 2 time: 265880.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 3 time: 234434.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 30 time: 233418.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 31 time: 250120.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 32 time: 234831.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 5 time: 239770.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 33 time: 256322.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 34 time: 252534.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 27 time: 262398.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 38 time: 255981.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 39 time: 234604.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 40 time: 231448.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 41 time: 231430.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 19 time: 243360.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 42 time: 233738.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 17 time: 259927.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 43 time: 232934.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 22 time: 233074.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 44 time: 232358.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 45 time: 231854.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 28 time: 242077.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 18 time: 233567.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 13 time: 246430.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 46 time: 247560.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 47 time: 255163.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 15 time: 243729.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 48 time: 234636.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 49 time: 260803.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 51 time: 255530.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 52 time: 264976.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 53 time: 233754.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 55 time: 254291.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 56 time: 248319.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 58 time: 254596.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 11 time: 232814.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 59 time: 263977.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 20 time: 231606.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 60 time: 246574.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+Starting... /home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_z_solve_line2967_loop.c.preproc.c ./sp.c_z_solve_line2967.vec
+[     0s]    INFO icelib.ice run: Result metric for original 5176532.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 812 time: 5056578.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 813 time: 5343581.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 808 time: 5525019.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 839 time: 5192345.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 840 time: 5185354.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 809 time: 5485596.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 810 time: 5415043.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 841 time: 5079996.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 842 time: 5480177.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 843 time: 5067999.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 814 time: 5383606.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 844 time: 5597059.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 845 time: 5558097.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 846 time: 5074420.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 847 time: 5064952.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 816 time: 5475029.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 848 time: 5628040.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 817 time: 5379619.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 849 time: 5080335.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 851 time: 5339329.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 820 time: 5510156.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 823 time: 5616256.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 824 time: 5312124.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 826 time: 5493412.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 853 time: 5062585.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 828 time: 5239158.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 829 time: 5065899.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 855 time: 5382741.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 830 time: 5059988.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 832 time: 5146701.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 835 time: 5421291.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 838 time: 5320041.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 856 time: 5346191.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 858 time: 5483797.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 859 time: 5070786.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 862 time: 5319261.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 864 time: 5061421.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 865 time: 5422092.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 866 time: 5344842.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 867 time: 5425549.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 868 time: 5439447.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 870 time: 5379429.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 871 time: 5543226.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 873 time: 5071194.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 878 time: 5433494.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 879 time: 5305846.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 883 time: 5437468.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 885 time: 5448333.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 888 time: 5441854.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 889 time: 5609736.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 890 time: 5073635.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 891 time: 5488164.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 892 time: 5387023.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 893 time: 5082136.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 894 time: 5406356.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 895 time: 5081551.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 896 time: 5400657.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 897 time: 5107880.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 898 time: 5504721.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 900 time: 5582550.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 901 time: 5451065.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 902 time: 5578374.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 903 time: 5249813.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 904 time: 5432389.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 905 time: 5076027.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 906 time: 5410387.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 907 time: 5617013.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 909 time: 5079794.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 910 time: 5516173.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 911 time: 5068070.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 912 time: 5639239.0 cc: X cfg: 69: indexUAJ = 3, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+Starting... /home/tteixei2/benchmarks/polybench/4.1/linear-algebra-kernels-2mm/extractedLoops ./2mm.c_kernel_2mm_line96_loop.c.preproc.c ./2mm.c_kernel_2mm_line96.vec
+[     0s]    INFO icelib.ice run: Result metric for original 2476012817.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 42 time: 2364378203.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 46 time: 2348896784.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 71 time: 2450766612.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 61 time: 2364222013.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 47 time: 2362355062.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 48 time: 2352139043.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 49 time: 2448554829.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 50 time: 2362574599.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 45 time: 2212259559.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 52 time: 2353873457.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 53 time: 2358681190.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 74 time: 2271908478.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 54 time: 2273931599.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 55 time: 2401084290.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 75 time: 2301712739.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 56 time: 2428968199.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 57 time: 2322081587.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 76 time: 2125724376.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 77 time: 2205072785.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 78 time: 2208319628.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 79 time: 2356953876.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 58 time: 2318096423.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 80 time: 2321736031.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 81 time: 2185539680.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 59 time: 2325563915.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 60 time: 2382881156.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 82 time: 2350329595.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 83 time: 2361767133.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 84 time: 2352571472.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 85 time: 2260208688.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 87 time: 2379963489.0 cc: X cfg: 69: indexUAJ = 2, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 88 time: 2361977847.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 89 time: 2422353836.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 90 time: 2193460481.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 91 time: 2323489551.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 93 time: 2354327730.0 cc: X cfg: 69: indexUAJ = 1, 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+Starting... /home/tteixei2/benchmarks/scimark2/default/default/extractedLoops ./kernel.c_kernel_measureSparseMatMult_line145_loop.c.preproc.c ./kernel.c_kernel_measureSparseMatMult_line145.vec
+[     0s]    INFO icelib.ice run: Result metric for original 16695.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 1 time: 27233.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 2 time: 20665.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 5 time: 21951.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 17 time: 20657.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 23 time: 21975.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 4 time: 21108.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 25 time: 23621.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 20 time: 22802.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 7 time: 21123.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 13 time: 23667.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 10 time: 19853.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 27 time: 19854.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 9 time: 19865.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 21 time: 19882.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 28 time: 23640.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 8 time: 22690.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 11 time: 21942.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 14 time: 22187.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 16 time: 21839.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 22 time: 19872.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 30 time: 20633.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 31 time: 23658.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 32 time: 23676.0 cc: X cfg: 75: UAJfac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 35 time: 22184.0 cc: X cfg: 75: UAJfac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+Starting... /home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s4117_line4978_loop.c.preproc.c ./tsc.c_s4117_line4978.vec
+[     0s]    INFO icelib.ice run: Result metric for original 69657.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 28 time: 48586.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 30 time: 48048.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 31 time: 45142.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 32 time: 47963.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 33 time: 50928.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 17 time: 45256.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 4 time: 48673.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 34 time: 44912.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 35 time: 55067.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 24 time: 50304.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 36 time: 44572.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 37 time: 45120.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 38 time: 50914.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 39 time: 50835.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 40 time: 55419.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 26 time: 50958.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+Starting... /home/tteixei2/benchmarks/spec2006/v1.1/435.gromacs/extractedLoops ./mdatom.c_init_mdatoms_line208_loop.c.preproc.c ./mdatom.c_init_mdatoms_line208.vec
+[     0s]    INFO icelib.ice run: Result metric for original 130790.0 .
+Starting... /home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s244_line2277_loop.c.preproc.c ./tsc.c_s244_line2277.vec
+[     0s]    INFO icelib.ice run: Result metric for original 97137.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 41 time: 81245.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 42 time: 104317.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 31 time: 71341.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 61 time: 102101.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 30 time: 73223.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 59 time: 91613.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 60 time: 75388.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 3 time: 96824.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 62 time: 73387.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 32 time: 69920.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 17 time: 70313.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 34 time: 71344.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 6 time: 96777.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 63 time: 71692.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 11 time: 84512.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 12 time: 92989.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 4 time: 70809.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 54 time: 74582.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 10 time: 78260.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 28 time: 70938.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 64 time: 148087.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 29 time: 84426.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 36 time: 78175.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 37 time: 73681.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 33 time: 78183.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 39 time: 88137.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 1 time: 126594.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 24 time: 70799.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 49 time: 75703.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 40 time: 75481.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+Starting... /home/tteixei2/benchmarks/netlib/default/whetstone/extractedLoops ./whetstone.c_main_line268_loop.c.preproc.c ./whetstone.c_main_line268.vec
+[     0s]    INFO icelib.ice run: Result metric for original 3060295277.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 4 time: 3102280995.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 5 time: 3100934474.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 2 time: 3097750488.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 31 time: 3101992107.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 32 time: 3101950617.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 33 time: 3056692378.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 34 time: 3056712588.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 21 time: 3056548170.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 36 time: 3122554227.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 17 time: 3056496317.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 8 time: 3056532232.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 10 time: 3056611268.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 38 time: 3363189575.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 39 time: 3056856758.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 41 time: 3057392763.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 43 time: 3056804330.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 44 time: 3102361384.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 45 time: 3097177247.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 46 time: 3057339415.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 9 time: 3096716836.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 47 time: 3056707815.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 48 time: 3056666108.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 12 time: 3101929727.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 13 time: 3056534434.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 14 time: 3097458899.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 50 time: 3096721230.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 15 time: 3101925122.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 16 time: 3056522136.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 24 time: 3097172994.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 23 time: 3102250213.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 26 time: 3101071882.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 27 time: 3056801021.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 29 time: 3101758237.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 51 time: 3096345880.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 53 time: 3056797897.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 54 time: 3097312047.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 55 time: 3102121657.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 57 time: 3102302031.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 58 time: 3097085287.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 59 time: 3096631773.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 60 time: 3101872327.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 61 time: 3096967768.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 62 time: 3101882827.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 65 time: 3057088970.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 66 time: 3056957455.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 67 time: 3097660281.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 68 time: 3056994819.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 69 time: 3108219625.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 70 time: 3096350781.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 72 time: 3095933646.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 74 time: 3097219347.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 77 time: 3096807519.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 78 time: 3102156387.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 79 time: 3097307839.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 81 time: 3111730848.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 83 time: 3102359867.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 84 time: 3101705470.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 85 time: 3104591633.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     1s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 86 time: 3102622707.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+Starting... /home/tteixei2/benchmarks/Kernels/SERIAL/Transpose/extractedLoops ./transpose.c_main_line141_loop.c.preproc.c ./transpose.c_main_line141.vec
+[     0s]    INFO icelib.ice run: Result metric for original 8637016.0 .
+Starting... /home/tteixei2/benchmarks/TSVC/default/default/extractedLoops ./tsc.c_s1221_line1962_loop.c.preproc.c ./tsc.c_s1221_line1962.vec
+[     0s]    INFO icelib.ice run: Result metric for original 22230.0 .
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 26 time: 33567.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 54 time: 34386.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 60 time: 33169.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 50 time: 34162.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 33 time: 36047.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 46 time: 33183.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 67 time: 33590.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 6 time: 54226.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 61 time: 31808.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 48 time: 34230.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 41 time: 32656.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 71 time: 38835.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 40 time: 33102.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 72 time: 34865.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 53 time: 57445.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 31 time: 33850.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 73 time: 32899.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 68 time: 33961.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 63 time: 33366.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 14 time: 32592.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 65 time: 33899.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 20 time: 57590.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 16 time: 32601.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 39 time: 31798.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 21 time: 31762.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 66 time: 33402.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 43 time: 58392.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 17 time: 31665.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 12 time: 57425.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 55 time: 31793.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 36 time: 33585.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 29 time: 53819.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 7 time: 57313.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 42 time: 61783.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 49 time: 32563.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 25 time: 68356.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 69 time: 139231.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 37 time: 32107.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 62 time: 32328.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 59 time: 32737.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 13 time: 57461.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 70 time: 31812.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 34 time: 34013.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 74 time: 57608.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 1 time: 54619.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 75 time: 31190.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 76 time: 32614.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 22 time: 31335.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 77 time: 33828.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 19 time: 32917.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 78 time: 32145.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 79 time: 57465.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 15 time: 32752.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 80 time: 32929.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 11 time: 53821.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 81 time: 57475.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 51 time: 34051.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 47 time: 32353.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 82 time: 57726.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 9 time: 57439.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 23 time: 71546.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 83 time: 57195.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 84 time: 32183.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 24 time: 39489.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 35 time: 34140.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 10 time: 31680.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 30 time: 33714.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 44 time: 35027.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 4 time: 31902.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 28 time: 32982.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 85 time: 32259.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 58 time: 35259.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 3 time: 54373.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 52 time: 34112.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 2 time: 61227.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 56 time: 57463.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 18 time: 31435.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 57 time: 42847.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 86 time: 30793.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 8 time: 31941.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 2, 101: OptionalStmt = False, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 64 time: 53842.0 cc: X cfg: 46: T1fac = 8, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 38 time: 37926.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 87 time: 32681.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 2, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 27 time: 57271.0 cc: X cfg: 46: T1fac = 2, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 32 time: 31245.0 cc: X cfg: 46: T1fac = 16, 90: OrBlock = 1, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 88 time: 58234.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 45 time: 147754.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 8
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 89 time: 58456.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 0, 101: OptionalStmt = True, 114: UNfac = 4
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 90 time: 58415.0 cc: X cfg: 46: T1fac = 32, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 2
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 5 time: 61221.0 cc: X cfg: 46: T1fac = 4, 90: OrBlock = 0, 101: OptionalStmt = False, 114: UNfac = 4

@@ -1,0 +1,10 @@
+/home/tteixei2/benchmarks/libraries/default/flac/extractedLoops ./lpc.c_FLAC__lpc_restore_signal_line977.vec 20079
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_exact_rhs_line601.vec 2695711
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_compute_rhs_line1653.vec 5134687
+/home/tteixei2/benchmarks/FreeBench/default/neural/extractedLoops ./neural.c_generateT_line307.vec 35322718
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_compute_rhs_line1424.vec 197902
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/SP/extractedLoops ./sp.c_initialize_line700.vec 2822377
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/UA-SNU/extractedLoops ./utils.c_adds2m1_line120.vec 831667
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/BT/extractedLoops ./bt.c_lhsy_line1293.vec 140770658
+/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/EP/extractedLoops ./ep.c_main_line147.vec 112536
+/home/tteixei2/benchmarks/libraries/default/flac/extractedLoops ./lpc.c_FLAC__lpc_restore_signal_line839.vec 45394

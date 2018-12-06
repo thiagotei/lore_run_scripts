@@ -1,0 +1,511 @@
+'mytiming.py' -> '/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/BT/extractedLoops/mytiming.py'
+'scop.locus' -> '/home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/BT/extractedLoops/scop.locus'
+Starting... /home/tteixei2/benchmarks/NPB/2.3-OpenACC-C/BT/extractedLoops ./bt.c_lhsy_line1191_loop.c.preproc.c ./bt.c_lhsy_line1191.vec
+'./bt.c_lhsy_line1191_loop.c.preproc.c' -> './bt.c_lhsy_line1191_loop.c.preproc_ice.c'
+/home/tteixei2/thiago/ice-personal/ice-locus-opentuner.py -f ./bt.c_lhsy_line1191_loop.c.preproc.c -t scop.locus -o suffix --search --ntests 500 --tfunc mytiming.py:getTimingMatMul --suffixinfo bt.c_lhsy_line1191 --debug
+[     0s]   DEBUG __main__ <module>: Main running!
+[     0s]   DEBUG LocusTreeTransformer __init__: Start
+[     0s]   DEBUG LocusTreeTransformer start: Start [<icelib.frontend.optlang.locus.locusast.SearchDef object at 0x7ffff081de90>, <icelib.frontend.optlang.locus.locusast.CodeRegDef object at 0x7ffff082e7d0>]
+[     0s]   DEBUG AbstractSearchTool __init__: Init SearchTool class
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS __init__: Number of tests: 500
+[     0s]   DEBUG icelib.ice __init__: Namespace(cache=False, debug=True, gchash=False, ntests=500, optfile='scop.locus', output='suffix', preproc=' ', search=True, srcdir='./', srcfiles=['./bt.c_lhsy_line1191_loop.c.preproc.c'], suffix='_ice', suffixinfo='bt.c_lhsy_line1191', tfunc='mytiming.py:getTimingMatMul')
+[     0s]   DEBUG icelib.ice run: Optuni: scop
+[     0s]   DEBUG icelib.ice listSrcFiles: Files ['./bt.c_lhsy_line1191_loop.c.preproc.c']
+[     0s]   DEBUG icelib.ice listSrcFiles: current file ./bt.c_lhsy_line1191_loop.c.preproc.c
+[     0s]   DEBUG icelib.ice listSrcFiles: srcfilenames ['./bt.c_lhsy_line1191_loop.c.preproc.c ICE_CODEFILE_C'] 
+[     0s]    INFO icelib.ice run: Reading and Parsing ./bt.c_lhsy_line1191_loop.c.preproc.c 
+[     0s]    INFO icelib.ice run: Parsed file ./bt.c_lhsy_line1191_loop.c.preproc.c
+[     0s]   DEBUG icelib.ice run: Found scop coderegion! ./bt.c_lhsy_line1191_loop.c.preproc.c kept!
+[     0s]   DEBUG icelib.ice run: prebuildcmd: measureorig: Truebuildcmd: make clean; make ./bt.c_lhsy_line1191.vecruncmd: ./bt.c_lhsy_line1191.vec ../input 10
+[     0s]    INFO icelib.ice run: Building the original... make clean; make ./bt.c_lhsy_line1191.vec
+[     0s]   DEBUG Commands callCmd: invoked: make clean; make ./bt.c_lhsy_line1191.vec
+[     0s]    INFO icelib.ice run: Running the original... ./bt.c_lhsy_line1191.vec ../input 10 | Omp threads None
+[     0s]   DEBUG Commands callCmd: invoked: ./bt.c_lhsy_line1191.vec ../input 10
+[     0s]    INFO icelib.ice run: Result metric for original 52299920.0 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS convertOptUni: start
+[     0s]   DEBUG Query apply: start
+[     0s]   DEBUG RoseUiuc readContent: Init ./bt.c_lhsy_line1191_loop.c.preproc.c .dep .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]   DEBUG Query transform: calling rose: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDepAvailable/loopLoriDepAvailable  ./tmp-Query-bt.c_lhsy_line1191-comb--1--1-IsDepAvailable.c
+[     0s]   DEBUG Commands callCmd: invoked: /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriDepAvailable/loopLoriDepAvailable  ./tmp-Query-bt.c_lhsy_line1191-comb--1--1-IsDepAvailable.c
+[     0s]   DEBUG Query transform: result of runnning:
+	std:
+[ICE/LoriDepAvailable]...
+Added Scop pragmas
+[PolyOpt] Using generic scop extractor
+[PolyOpt] Done SCoP extraction
+[PolyOpt] Done SCoP extraction
+inspectBottomUpFunctionBody scop
+after scop
+[PolyOpt] Start SCoP extraction
+inspectBottomUpFunctionBody endscop
+[PolyOpt] Done SCoP extraction
+[ScopExtraction] Generic: done
+s0[w0] -> s0[w0] depth = 1 WAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s1[r0] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s1[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s2[r0] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> __tmp3_6__ = __tmp1_4__ * __tmp2_5__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s9[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][1][1] = u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s10[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][1][2] = u[__i_3__][__j_7__][__k_8__][1] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s14[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][2][1] = -c2 * u[__i_3__][__j_7__][__k_8__][1] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s15[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][2][2] =(2.0 - c2) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s16[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][2][3] = -c2 * u[__i_3__][__j_7__][__k_8__][3] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s20[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][3][2] = u[__i_3__][__j_7__][__k_8__][3] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s21[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][3][3] = u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s23[r10] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][4][0] =(c2 *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__ - c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s23[r12] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][4][0] =(c2 *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__ - c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s25[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][4][2] = c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__ - 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + 3.0 * u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__);
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s27[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> fjac[__i_3__][__j_7__][__k_8__][4][4] = c1 * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s34[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> njac[__i_3__][__j_7__][__k_8__][1][1] = c3c4 * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s40[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> njac[__i_3__][__j_7__][__k_8__][2][2] = con43 * c3c4 * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s46[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> njac[__i_3__][__j_7__][__k_8__][3][3] = c3c4 * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s0[w0] -> s52[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0]; -> njac[__i_3__][__j_7__][__k_8__][4][4] = c1345 * __tmp1_4__;
+	reference:	__tmp1_4__ -> __tmp1_4__
+s1[r0] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s1[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s1[w0] -> s1[w0] depth = 1 WAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s2[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> __tmp3_6__ = __tmp1_4__ * __tmp2_5__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s8[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][1][0] = -(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][2]) * __tmp2_5__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s13[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][2][0] = -(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] * __tmp2_5__) + 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__);
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s13[r10] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][2][0] = -(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] * __tmp2_5__) + 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__);
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s18[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][3][0] = -(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s23[r7] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][4][0] =(c2 *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__ - c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s24[r3] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][4][1] = -c2 * u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][2] * __tmp2_5__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s25[r10] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][4][2] = c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__ - 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + 3.0 * u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__);
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s26[r3] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> fjac[__i_3__][__j_7__][__k_8__][4][3] = -c2 *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s33[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][1][0] = -c3c4 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][1];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s38[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][2][0] = -con43 * c3c4 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][2];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s43[r1] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][3][0] = -c3c4 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][3];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s48[r17] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s49[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][4][1] =(c3c4 - c1345) * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][1];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s50[r3] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][4][2] =(con43 * c3c4 - c1345) * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][2];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s1[w0] -> s51[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp2_5__ = __tmp1_4__ * __tmp1_4__; -> njac[__i_3__][__j_7__][__k_8__][4][3] =(c3c4 - c1345) * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][3];
+	reference:	__tmp2_5__ -> __tmp2_5__
+s2[r0] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	__tmp3_6__ = __tmp1_4__ * __tmp2_5__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s2[r1] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	__tmp3_6__ = __tmp1_4__ * __tmp2_5__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s2[w0] -> s2[w0] depth = 1 WAW [ < * * ][? ? ? ]
+	statement:	__tmp3_6__ = __tmp1_4__ * __tmp2_5__; -> __tmp3_6__ = __tmp1_4__ * __tmp2_5__;
+	reference:	__tmp3_6__ -> __tmp3_6__
+s2[w0] -> s48[r2] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp3_6__ = __tmp1_4__ * __tmp2_5__; -> njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4];
+	reference:	__tmp3_6__ -> __tmp3_6__
+s2[w0] -> s48[r8] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp3_6__ = __tmp1_4__ * __tmp2_5__; -> njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4];
+	reference:	__tmp3_6__ -> __tmp3_6__
+s2[w0] -> s48[r13] depth = 1 RAW [ < * * ][? ? ? ]
+	statement:	__tmp3_6__ = __tmp1_4__ * __tmp2_5__; -> njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4];
+	reference:	__tmp3_6__ -> __tmp3_6__
+s8[r2] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][1][0] = -(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][2]) * __tmp2_5__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s9[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][1][1] = u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s10[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][1][2] = u[__i_3__][__j_7__][__k_8__][1] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s13[r2] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][2][0] = -(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] * __tmp2_5__) + 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__); -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s13[r10] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][2][0] = -(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] * __tmp2_5__) + 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__); -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s14[r2] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][2][1] = -c2 * u[__i_3__][__j_7__][__k_8__][1] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s15[r2] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][2][2] =(2.0 - c2) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s16[r2] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][2][3] = -c2 * u[__i_3__][__j_7__][__k_8__][3] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s18[r2] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][3][0] = -(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s20[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][3][2] = u[__i_3__][__j_7__][__k_8__][3] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s21[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][3][3] = u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s23[r10] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][0] =(c2 *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__ - c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s23[r12] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][0] =(c2 *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__ - c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s23[r7] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][0] =(c2 *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__ - c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__) * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s24[r3] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][1] = -c2 * u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][2] * __tmp2_5__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s25[r2] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][2] = c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__ - 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + 3.0 * u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__); -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s25[r10] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][2] = c1 * u[__i_3__][__j_7__][__k_8__][4] * __tmp1_4__ - 0.5 * c2 *((u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1] + 3.0 * u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2] + u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__); -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s26[r3] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][3] = -c2 *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][3]) * __tmp2_5__; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s27[r2] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	fjac[__i_3__][__j_7__][__k_8__][4][4] = c1 * u[__i_3__][__j_7__][__k_8__][2] * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s33[r1] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][1][0] = -c3c4 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][1]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s34[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][1][1] = c3c4 * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s38[r2] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][2][0] = -con43 * c3c4 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][2]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s40[r2] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][2][2] = con43 * c3c4 * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s43[r1] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][3][0] = -c3c4 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][3]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s46[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][3][3] = c3c4 * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+s48[r17] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s48[r2] -> s2[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4]; -> __tmp3_6__ = __tmp1_4__ * __tmp2_5__;
+	reference:	__tmp3_6__ -> __tmp3_6__
+s48[r8] -> s2[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4]; -> __tmp3_6__ = __tmp1_4__ * __tmp2_5__;
+	reference:	__tmp3_6__ -> __tmp3_6__
+s48[r13] -> s2[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][0] = -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][1] * u[__i_3__][__j_7__][__k_8__][1]) -(con43 * c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][2] * u[__i_3__][__j_7__][__k_8__][2]) -(c3c4 - c1345) * __tmp3_6__ *(u[__i_3__][__j_7__][__k_8__][3] * u[__i_3__][__j_7__][__k_8__][3]) - c1345 * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][4]; -> __tmp3_6__ = __tmp1_4__ * __tmp2_5__;
+	reference:	__tmp3_6__ -> __tmp3_6__
+s49[r2] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][1] =(c3c4 - c1345) * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][1]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s50[r3] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][2] =(con43 * c3c4 - c1345) * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][2]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s51[r2] -> s1[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][3] =(c3c4 - c1345) * __tmp2_5__ * u[__i_3__][__j_7__][__k_8__][3]; -> __tmp2_5__ = __tmp1_4__ * __tmp1_4__;
+	reference:	__tmp2_5__ -> __tmp2_5__
+s52[r1] -> s0[w0] depth = 1 WAR [ < * * ][? ? ? ]
+	statement:	njac[__i_3__][__j_7__][__k_8__][4][4] = c1345 * __tmp1_4__; -> __tmp1_4__ = 1.0 / u[__i_3__][__j_7__][__k_8__][0];
+	reference:	__tmp1_4__ -> __tmp1_4__
+[ICE/LoriDepAvailable] end, Res 0
+
+-----
+[     0s]    INFO Query apply: IsDepAvailable returns True.
+[     0s]    INFO Query apply: IsPerfectLoopNest returns True.
+[     0s]    INFO Query apply: LoopNestInfo returns 3.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertOptUni: DeadCodeElimination Starting on scop ...
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertOptUni: DeadCodeElimination Ended on scop ...
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS convertOptUni: name: scop
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertOptUni: end. Searchable nodes:
+31: permorder, 46: indexT1, 52: T1fac, 75: indexUAJ, 81: UAJfac, 97: OrBlock, 108: OptionalStmt, 119: UNfac
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]   DEBUG LocusOptimizer calcFuncExprVal: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertOptUni: Search space size: 1728
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS search: Orig metric 52299920.0.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 1 -> 31: permorder = [1, 0, 2], 46: indexT1 = 3, 52: T1fac = 16, 75: indexUAJ = 1, 81: UAJfac = 2, 97: OrBlock = 2, 108: OptionalStmt = True, 119: UNfac = 8
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 1 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 3 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 16 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 8 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 2, 75: 1, 108: True, 46: 3, 81: 2, 52: 16, 119: 8, 31: [1, 0, 2]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 1
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING CodeGen genCode: Optimization not legal /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriInterchange/loopLoriInterchange  ./tmp-bt.c_lhsy_line1191-comb-1-0-Interchange.c . file: ./bt.c_lhsy_line1191_loop.c.preproc.c at annotation: scop.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 2 -> 31: permorder = [2, 0, 1], 46: indexT1 = 1, 52: T1fac = 4, 75: indexUAJ = 1, 81: UAJfac = 2, 97: OrBlock = 1, 108: OptionalStmt = False, 119: UNfac = 4
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 1 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 4 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 4 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 1, 75: 1, 108: False, 46: 1, 81: 2, 52: 4, 119: 4, 31: [2, 0, 1]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 2
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING CodeGen genCode: Optimization not legal /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriInterchange/loopLoriInterchange  ./tmp-bt.c_lhsy_line1191-comb-2-0-Interchange.c . file: ./bt.c_lhsy_line1191_loop.c.preproc.c at annotation: scop.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 3 -> 31: permorder = [2, 0, 1], 46: indexT1 = 1, 52: T1fac = 16, 75: indexUAJ = 2, 81: UAJfac = 2, 97: OrBlock = 2, 108: OptionalStmt = False, 119: UNfac = 8
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 2 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 2 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 16 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 8 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 2, 75: 2, 108: False, 46: 1, 81: 2, 52: 16, 119: 8, 31: [2, 0, 1]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 3
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING CodeGen genCode: Optimization not legal /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriInterchange/loopLoriInterchange  ./tmp-bt.c_lhsy_line1191-comb-3-0-Interchange.c . file: ./bt.c_lhsy_line1191_loop.c.preproc.c at annotation: scop.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 33 -> 31: permorder = [0, 1, 2], 46: indexT1 = 1, 52: T1fac = 32, 75: indexUAJ = 2, 81: UAJfac = 4, 97: OrBlock = 2, 108: OptionalStmt = True, 119: UNfac = 8
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 2 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 32 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 8 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 2, 75: 2, 108: True, 46: 1, 81: 4, 52: 32, 119: 8, 31: [0, 1, 2]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 33
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./bt.c_lhsy_line1191_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building... make clean; make ./bt.c_lhsy_line1191.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running... ./bt.c_lhsy_line1191.vec ../input 10 | Omp threads None
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS getMetricFromResult: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff0853d70>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS getMetricFromResult: Output:
+ f.p. array njac: -3344.837142
+f.p. array fjac: 1475901.319041
+
+Scalar k: 63
+Scalar j: 64
+Scalar i: 63
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+219870935	220011317	208621860	219934257	33946028	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 33 cfgexec: 1 check: None time: 208621860.0 speedup: 0.250692425041 cc: X cfg: 31: permorder = [0, 1, 2], 46: indexT1 = 1, 52: T1fac = 32, 75: indexUAJ = 2, 81: UAJfac = 4, 97: OrBlock = 2, 108: OptionalStmt = True, 119: UNfac = 8 
+[     0s]    INFO opentuner.search.plugin.DisplayPlugin display: tests=4, best {'46': 1, '31': [0, 1, 2], '75': 2, '52': 32, '108': True, '81': 4, '119': 8, '97': 2}, cost time=208621860.0000, found by RandomNelderMead
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 34 -> 31: permorder = [1, 0, 2], 46: indexT1 = 2, 52: T1fac = 16, 75: indexUAJ = 1, 81: UAJfac = 4, 97: OrBlock = 0, 108: OptionalStmt = True, 119: UNfac = 4
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 1 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 2 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 16 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 4 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 0, 75: 1, 108: True, 46: 2, 81: 4, 52: 16, 119: 4, 31: [1, 0, 2]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 34
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s] WARNING CodeGen genCode: Optimization not legal /home/tteixei2/thiago/ice-personal/icelib/tools/opts/roselori/loopLoriInterchange/loopLoriInterchange  ./tmp-bt.c_lhsy_line1191-comb-34-0-Interchange.c . file: ./bt.c_lhsy_line1191_loop.c.preproc.c at annotation: scop.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 39 -> 31: permorder = [0, 1, 2], 46: indexT1 = 1, 52: T1fac = 32, 75: indexUAJ = 2, 81: UAJfac = 4, 97: OrBlock = 2, 108: OptionalStmt = False, 119: UNfac = 8
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 2 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 32 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 8 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 2, 75: 2, 108: False, 46: 1, 81: 4, 52: 32, 119: 8, 31: [0, 1, 2]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 39
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roseloriref.Unroll'> .
+[     0s]    INFO CodeGen genCode: Finished optimizing file ./bt.c_lhsy_line1191_loop.c.preproc.c.
+[     0s]    INFO CodeGen genCode: end
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Building... make clean; make ./bt.c_lhsy_line1191.vec
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Running... ./bt.c_lhsy_line1191.vec ../input 10 | Omp threads None
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS getMetricFromResult: Using external function to get kernel timing: <function getTimingMatMul at 0x7ffff0853d70>
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS getMetricFromResult: Output:
+ f.p. array njac: -3344.837142
+f.p. array fjac: 1475901.319041
+
+Scalar k: 63
+Scalar j: 64
+Scalar i: 63
+Simulation time (cycles) stats:
+ min	max	mean	median	stdv
+250537822	250681073	236273793	250609293	43015851	
+ 
+Err:
+ 
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: Run cfg_id: 39 cfgexec: 2 check: None time: 236273793.0 speedup: 0.221353030042 cc: X cfg: 31: permorder = [0, 1, 2], 46: indexT1 = 1, 52: T1fac = 32, 75: indexUAJ = 2, 81: UAJfac = 4, 97: OrBlock = 2, 108: OptionalStmt = False, 119: UNfac = 8 
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: start
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS compile_and_run: @@@ cfg_id: 40 -> 31: permorder = [0, 1, 2], 46: indexT1 = 1, 52: T1fac = 32, 75: indexUAJ = 2, 81: UAJfac = 4, 97: OrBlock = 1, 108: OptionalStmt = True, 119: UNfac = 8
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 75 = 2 VALID in range: 1 .. 2 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 46 = 1 VALID in range: 1 .. 3 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 81 = 4 VALID in range: 2 .. 4 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 52 = 32 VALID in range: 2 .. 32 .
+[     0s]    INFO LocusOptimizer checkBounds: Cfg node 119 = 8 VALID in range: 2 .. 8 .
+[     0s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: cfgint:
+{97: 1, 75: 2, 108: True, 46: 1, 81: 4, 52: 32, 119: 8, 31: [0, 1, 2]}
+[     0s]    INFO icelib.tools.search.opentunertoolLOCUS convertDesiredResult: start
+[     0s]    INFO CodeGen genCode: start
+[     0s]    INFO Interpreter interpreter: comb 40
+[     0s]    INFO LocusAST execute: Calling opt 0 <class 'icelib.tools.opts.roselori.Interchange'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]    INFO LocusAST execute: Calling opt 1 <class 'icelib.tools.opts.roselori.UnrollAndJam'> .
+[     0s] WARNING RoseUiuc readContent: File - ./bt.c_lhsy_line1191_loop.c.preproc.dep - not found! Maybe it wasn't necessary.
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.query.ListInnerLoops'> .
+[     0s]    INFO LocusAST execute: Calling opt 2 <class 'icelib.tools.opts.roseloriref.Distribute'> .
+[     1s]   DEBUG icelib.tools.search.opentunertoolLOCUS _revert2origsearchnodes: Reverting optspace to the original state.
+[     1s]   DEBUG icelib.tools.search.opentunertoolLOCUS compile_and_run: Returned the optuni to original state.
+Traceback (most recent call last):
+  File "/home/tteixei2/thiago/ice-personal/ice-locus-opentuner.py", line 33, in <module>
+    ice_inst.run()
+  File "/home/tteixei2/thiago/ice-personal/icelib/ice.py", line 285, in run
+    self.searchtool.search(origmetric)
+  File "/home/tteixei2/thiago/ice-personal/icelib/tools/search/opentunertoolLOCUS.py", line 391, in search
+    oh = self._trm.main()
+  File "/home/tteixei2/.local/lib/python2.7/site-packages/opentuner/tuningrunmain.py", line 199, in main
+    self.search_driver.main()
+  File "/home/tteixei2/.local/lib/python2.7/site-packages/opentuner/search/driver.py", line 275, in main
+    self.run_generation_results(offset=-self.args.pipelining)
+  File "/home/tteixei2/.local/lib/python2.7/site-packages/opentuner/search/driver.py", line 227, in run_generation_results
+    self.wait_for_results(self.generation + offset)
+  File "/home/tteixei2/.local/lib/python2.7/site-packages/opentuner/tuningrunmain.py", line 217, in results_wait
+    self.measurement_driver.process_all()
+  File "/home/tteixei2/.local/lib/python2.7/site-packages/opentuner/measurement/driver.py", line 212, in process_all
+    self.run_desired_result(dr)
+  File "/home/tteixei2/.local/lib/python2.7/site-packages/opentuner/measurement/driver.py", line 130, in run_desired_result
+    desired_result.limit)
+  File "/home/tteixei2/thiago/ice-personal/icelib/tools/search/opentunertoolLOCUS.py", line 451, in compile_and_run
+    self.iceargs, cfg_id)
+  File "/home/tteixei2/thiago/ice-personal/icelib/backend/codegen.py", line 78, in genCode
+    newsrccode = interpreter(space, newsrccode, args, combid)
+  File "/home/tteixei2/thiago/ice-personal/icelib/backend/interpreter.py", line 20, in interpreter
+    optspace.execute(optspace.scope)
+  File "/home/tteixei2/thiago/ice-personal/icelib/frontend/optlang/locus/locusast.py", line 1597, in execute
+    self.body.execute(scope)
+  File "/home/tteixei2/thiago/ice-personal/icelib/frontend/optlang/locus/locusast.py", line 1530, in execute
+    ret = inst.execute(self.scope)
+  File "/home/tteixei2/thiago/ice-personal/icelib/frontend/optlang/locus/locusast.py", line 1444, in execute
+    self.trueblock.execute(scope)
+  File "/home/tteixei2/thiago/ice-personal/icelib/frontend/optlang/locus/locusast.py", line 1530, in execute
+    ret = inst.execute(self.scope)
+  File "/home/tteixei2/thiago/ice-personal/icelib/frontend/optlang/locus/locusast.py", line 919, in execute
+    self.codeseqname, self.iceargs, LocusNode.combid, LocusNode.optid)
+  File "/home/tteixei2/thiago/ice-personal/icelib/tools/opts/roseloriref.py", line 142, in apply
+    RoseLoriRef.toolPath('loop'+cls.getOptName()), args)
+  File "/home/tteixei2/thiago/ice-personal/icelib/tools/opts/roseloriref.py", line 191, in transform
+    std, error, retcode = Commands.callCmd(str_command)
+  File "/home/tteixei2/thiago/ice-personal/icelib/util/cmds.py", line 22, in callCmd
+    output, error_out  = p.communicate()
+  File "/usr/lib/python2.7/subprocess.py", line 800, in communicate
+    return self._communicate(input)
+  File "/usr/lib/python2.7/subprocess.py", line 1417, in _communicate
+    stdout, stderr = self._communicate_with_poll(input)
+  File "/usr/lib/python2.7/subprocess.py", line 1471, in _communicate_with_poll
+    ready = poller.poll()
+KeyboardInterrupt
