@@ -16,7 +16,8 @@ with open(results.a, 'r') as inporig, open(results.b,'r') as inpcurr:
             val1 = float(line1.split()[-1])
             val2 = float(line2.split()[-1])
             #print val1, val2, math.fabs(val1-val2) >= 10e-4
-            if math.fabs(val1-val2) >= 10e-4:
+            #if math.fabs(val1-val2) >= 10e-4:
+            if math.fabs(val1-val2) >= 10e-6*val1:
                 print "Difference bigger: abs(", val1,"-", val2, ")", math.fabs(val1-val2)
                 code = 2
                 break
