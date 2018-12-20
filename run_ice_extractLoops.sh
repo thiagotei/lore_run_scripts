@@ -57,13 +57,13 @@ do
 
 		#sfinfo=${sfinfoitmp##./}
 		sfinfo=${sfinfoitmp}
-	#	cmd="$ICEBIN -f $loopfile -t scop.locus -o suffix --search --ntests $NTESTS \
-	#		--tfunc mytiming.py:getTimingMatMul --suffixinfo ${sfinfo} \
-	#		--loredb_save --loredb_user tteixei2 --loredb_ip 192.17.58.228  \
-	#		--loredb_pass polaris --loredb_bench ${benchInfo}" # --debug"
 		cmd="$ICEBIN -f $loopfile -t scop.locus -o suffix --search --ntests $NTESTS \
 			--tfunc mytiming.py:getTimingMatMul --suffixinfo ${sfinfo} \
-			" #--debug"
+			--loredb_save --loredb_user tteixei2 --loredb_ip 192.17.58.228  \
+			--loredb_pass polaris --loredb_bench ${benchInfo} --debug"
+	#	cmd="$ICEBIN -f $loopfile -t scop.locus -o suffix --search --ntests $NTESTS \
+	#		--tfunc mytiming.py:getTimingMatMul --suffixinfo ${sfinfo} \
+#			" #--debug"
 		echo $cmd
 		$cmd
 		cp ice.log ${sfinfo}_ice.log

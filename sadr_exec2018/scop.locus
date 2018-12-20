@@ -3,7 +3,7 @@ Search {
 	prebuildcmd = "";
 	#measureorig = True;
 	measureorig = False;
-	buildcmd = "make clean; CC=icc make VECFILENAME";
+	buildcmd = "make CC=icc CCFAMILY=icc clean VECFILENAME";
 	runcmd = "taskset -c 3 VECFILENAME ../input 100";
 	#buildorig = "make clean; CC=icc make VECFILENAME.avx2";
 	#runorig = "taskset -c 3 VECFILENAME.avx2 ../input 100";
