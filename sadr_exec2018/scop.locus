@@ -4,10 +4,10 @@ Search {
 	#measureorig = True;
 	measureorig = False;
 	buildcmd = "make CC=icc CCFAMILY=icc clean VECFILENAME";
-	runcmd = "taskset -c 3 VECFILENAME ../input 100";
-	#buildorig = "make clean; CC=icc make VECFILENAME.avx2";
-	#runorig = "taskset -c 3 VECFILENAME.avx2 ../input 100";
-
+	runcmd = "taskset -c 3 VECFILENAME ../input 100 | tee output_INFOFILENAME.log";
+	buildorig = "make CC=icc CCFAMILY=icc clean VECFILENAME";
+	runorig = "taskset -c 3 VECFILENAME ../input 100 | tee output_orig_INFOFILENAME.log";
+	checkcmd = "/home/tteixei2/lore_run_scripts/gienah_exec_loredb_nov2018/checkfuncloredb.py -a output_orig_INFOFILENAME.log -b output_INFOFILENAME.log";
 }
 
 CodeReg scop {
