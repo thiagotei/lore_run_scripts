@@ -3,8 +3,9 @@
 BASEDIR=`pwd`
 #ICEBIN=/home/tteixei2/thiago/ice-personal/ice-locus-opentuner.py
 ICEBIN=ice-locus-opentuner-loredb.py
-NTESTS=500
-#NTESTS=5
+#NTESTS=500
+NTESTS=5
+
 
 trap "exit" INT
 while read p;
@@ -13,7 +14,7 @@ do
 	dirstr=${vars[0]}
 	loopstr=${vars[1]}
 	# Copy timing function
-	cp -v mytiming.py $dirstr
+	cp -v newtiming.py $dirstr
 
 	# Copy locus file
 	cp -v scop.locus $dirstr
@@ -58,15 +59,17 @@ do
 		#sfinfo=${sfinfoitmp##./}
 		sfinfo=${sfinfoitmp}
 		cmd="$ICEBIN -f $loopfile -t scop.locus -o suffix --search --ntests $NTESTS \
-			--tfunc mytiming.py:getTimingMatMul --suffixinfo ${sfinfo} \
+			--tfunc newtiming.py:getTiming --suffixinfo ${sfinfo} \
 			--loredb_save --loredb_user tteixei2 --loredb_ip 192.17.58.228  \
-			--loredb_pass polaris --loredb_bench ${benchInfo}"# --debug"
+			--loredb_pass polaris --loredb_bench ${benchInfo} --equery --debug"
+
 	#	cmd="$ICEBIN -f $loopfile -t scop.locus -o suffix --search --ntests $NTESTS \
 	#		--tfunc mytiming.py:getTimingMatMul --suffixinfo ${sfinfo} \
 #			" #--debug"
+
 		echo $cmd
 		$cmd
-		cp ice.log ${sfinfo}_ice.log
+		#cp ice.log ${sfinfo}_ice.log
 		echo $dirstr $loopfile Done!
 		cd $BASEDIR
 	fi
