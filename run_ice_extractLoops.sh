@@ -3,8 +3,8 @@
 BASEDIR=`pwd`
 #ICEBIN=/home/tteixei2/thiago/ice-personal/ice-locus-opentuner.py
 ICEBIN=ice-locus-opentuner-loredb.py
-#NTESTS=500
-NTESTS=5
+NTESTS=500
+#NTESTS=5
 
 
 trap "exit" INT

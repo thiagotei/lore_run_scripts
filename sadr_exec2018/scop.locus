@@ -1,12 +1,14 @@
 
 Search {
-	prebuildcmd = "";
+	prebuildcmd = "rm -rvf opentuner.*";
 	measureorig = True;
 	#measureorig = False;
-	buildcmd = "make CC=icc CCFAMILY=icc VECFILENAME";
-	runcmd = "taskset -c 3 VECFILENAME ../input 100 | tee output_INFOFILENAME.log";
-	buildorig = "make CC=icc CCFAMILY=icc VECFILENAME";
-	runorig = "taskset -c 3 VECFILENAME ../input 100 | tee output_orig_INFOFILENAME.log";
+	buildcmd = "rm VECFILENAME; make CC=icc CCFAMILY=icc VECFILENAME";
+	#runcmd = "taskset -c 3 VECFILENAME ../input 100 | tee output_INFOFILENAME.log";
+	runcmd = "taskset -c 3 VECFILENAME ../input 100";
+	buildorig = "rm VECFILENAME; make CC=icc CCFAMILY=icc VECFILENAME";
+	#runorig = "taskset -c 3 VECFILENAME ../input 100 | tee output_orig_INFOFILENAME.log";
+	runorig = "taskset -c 3 VECFILENAME ../input 100";
 	checkcmd = "/home/tteixei2/lore_run_scripts/gienah_exec_loredb_nov2018/checkfuncloredb.py -a output_orig_INFOFILENAME.log -b output_INFOFILENAME.log";
 }
 

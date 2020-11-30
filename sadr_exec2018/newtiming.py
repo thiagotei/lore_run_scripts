@@ -21,7 +21,7 @@ def getTiming(stddic, error):
             r = lines_iter.next()
             break
 
-    result = 'N/A'
+    result = float('Inf') #'N/A'
     if r:
         m = re.split('\s*', r)
         #print m
