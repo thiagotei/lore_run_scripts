@@ -34,21 +34,24 @@ def instantiate_template(template_file, names, out_dir, outfile_name):
 #   mv <file>.orig <file>
 def run(run_dir, vec_mode, src_file):
     num_cores = multiprocessing.cpu_count()
+    old_layout = os.path.split(run_dir)[1] == 'extractedLoops'
 
     #src_file='bt.c_compute_rhs_line1892_loop.c'
     #src_file='bt.c_compute_rhs_line1907_loop.c'
     iceorig_file=src_file+'.iceorig'
     locus_outfile_suffix='.opt'
     opt_file=re.sub('\.c$',f'{locus_outfile_suffix}.c', src_file)
-    codelet_name=re.sub('_loop\.c$','', src_file)
+    codelet_name=re.sub('_loop\.c$','', src_file) if old_layout else re.sub('_loop\.c\.0\.c$','', src_file)
     exe_file=codelet_name+"."+vec_mode
     build_cmd_sh_file='buildcmd.sh'
+    run_cmd_sh_file='runcmd.sh'
     timing_script_file='loreTiming.py'
-    timing_fn_name='getTiming'
+    timing_fn_name='getTiming' if old_layout else 'getTimingNew'
 
     # Names for template instantiation
     names = {
-        "src_file": src_file, "iceorig_file": iceorig_file, "opt_file": opt_file, "exe_file": exe_file, "build_cmd_sh": build_cmd_sh_file,
+        "src_file": src_file, "iceorig_file": iceorig_file, "opt_file": opt_file, "exe_file": exe_file, 
+        "build_cmd_sh": build_cmd_sh_file, "run_cmd_sh": run_cmd_sh_file,
         "build_cmd": f"make CC=icc CCFAMILY=icc ./{exe_file}",
         "run_cmd": f"taskset -c {num_cores-1} ./{exe_file} ../input 100",
         "orig_build_type_name": "orig", "opt_build_type_name": "opt",
@@ -57,7 +60,9 @@ def run(run_dir, vec_mode, src_file):
 
     instantiate_template('scop.locus.template', names, run_dir,"scop.locus")
     full_build_cmd_sh_file = instantiate_template(build_cmd_sh_file+'.template', names, run_dir, build_cmd_sh_file)
+    full_run_cmd_sh_file = instantiate_template(run_cmd_sh_file+'.template', names, run_dir, run_cmd_sh_file)
     os.chmod(full_build_cmd_sh_file, stat.S_IRWXU)
+    os.chmod(full_run_cmd_sh_file, stat.S_IRWXU)
     instantiate_template(timing_script_file+'.template', names, run_dir, timing_script_file)
 
     full_src_file=os.path.join(run_dir, src_file)
