@@ -1,0 +1,2 @@
+\#!/bin/bash
+LD_LIBRARY_PATH=../../../../../common:../../../../../cape-experiment-scripts/utils/codeletProbe:\${LD_LIBRARY_PATH} $run_cmd
