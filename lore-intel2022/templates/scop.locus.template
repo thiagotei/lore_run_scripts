@@ -4,9 +4,9 @@ Search {
 	measureorig = True;
 	\#measureorig = False;
 	buildcmd = "./$build_cmd_sh $opt_build_type_name";
-	runcmd = "$run_cmd";
+	runcmd = "./$run_cmd_sh";
 	buildorig = "./$build_cmd_sh $orig_build_type_name";
-	runorig = "$run_cmd";
+	runorig = "./$run_cmd_sh";
 }
 
 CodeReg scop {
