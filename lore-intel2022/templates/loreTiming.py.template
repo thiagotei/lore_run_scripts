@@ -1,6 +1,19 @@
 import re                                                                       
+
+def make_result(metric):
+    return {'metric' : metric,
+            'exps' : tuple([(metric,)]),
+            'unit' : ('cycles',),
+            'desc' : ('Total',)}
                                                                                 
-def ${timing_fn_name}(std, error):                                                
+#if $timing_fn_name == 'getTimingNew'
+def getTimingNew(std,error):
+    metric=0.0
+    with open('time.out') as f:
+        metric = float(f.readline())
+    return make_result(metric)
+#else
+def getTiming(std,error):
     \#print std                                                                  
     pattern = re.compile(r"^ min\s+max.*")                                      
     r = None                                                                    
@@ -25,12 +38,10 @@ def ${timing_fn_name}(std, error):
         if m and len(m) >= 4:                                                   
             \# get the median                                                    
             metric = float(m[3])                                                
-            result = {'metric' : metric,                                        
-                     'exps' : tuple([(metric,)]),                               
-                     'unit' : ('cycles',),                                      
-                     'desc' : ('Total',)}                                       
+            result = make_result(metric)                                       
         else:                                                                   
             result = {'metric': 'N/A'}                                          
     else:                                                                       
         result = {'metric': 'N/A'}                                              
     return result  
+#end if
