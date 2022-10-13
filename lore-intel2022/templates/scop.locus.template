@@ -1,3 +1,7 @@
+\# Getting some environmental variables to be saved to database
+cc_version = getenv("LORE_CC_VERSION", "1.0");
+cxx = getenv("LORE_CXX", "g++"); \#"gcc";\#"icx";
+cc  = getenv("LORE_CC",  "gcc"); \#"gcc";\#"icx";
 
 Search {
 	prebuildcmd = "rm -rvf opentuner.*";

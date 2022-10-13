@@ -9,8 +9,9 @@ def make_result(metric):
 #if $timing_fn_name == 'getTimingNew'
 def getTimingNew(std,error):
     metric=0.0
+    \# Read the last line containing most recent measurement
     with open('time.out') as f:
-        metric = float(f.readline())
+        metric = float(f.readlines()[-1])
     return make_result(metric)
 #else
 def getTiming(std,error):
