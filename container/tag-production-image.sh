@@ -3,7 +3,7 @@
 # Usage: tag-production-image.sh [ <tag-name> ]
 # If tag name provided, use that; otherwise tag development image to be production.
 
-IMG_URL="registry.gitlab.com/davidwong/lore"
+IMG_URL="registry.gitlab.com/davidwong/lore_run_scripts"
 tag_img="${IMG_URL}:development"
 prod_img="${IMG_URL}:production"
 if [[ $# == 1 ]]; then

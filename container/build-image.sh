@@ -49,10 +49,10 @@ docker login registry.gitlab.com
 [[ $http_proxy != http://* ]] && http_proxy=http://$http_proxy
 [[ $https_proxy != http://* ]] && https_proxy=http://$https_proxy
 pwd
-docker build --build-arg http_proxy=$http_proxy --build-arg https_proxy=$https_proxy --pull --rm -f "./Dockerfile" -t registry.gitlab.com/davidwong/lore:development  "."
+docker build --build-arg http_proxy=$http_proxy --build-arg https_proxy=$https_proxy --pull --rm -f "./Dockerfile" -t registry.gitlab.com/davidwong/lore_run_scripts:development  "."
 exit 0
 
 # TODO: delete this with other scripts being used to push and tag images
 if [[ $push_image = true ]]; then
-  docker push registry.gitlab.com/davidwong/lore
+  docker push registry.gitlab.com/davidwong/lore_run_scripts
 fi

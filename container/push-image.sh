@@ -8,7 +8,7 @@ if [[ $# != 1 ]]; then
 fi
 tag_name="$1"
 
-IMG_URL="registry.gitlab.com/davidwong/lore"
+IMG_URL="registry.gitlab.com/davidwong/lore_run_scripts"
 dev_img="${IMG_URL}:development"
 tag_img="${IMG_URL}:${tag_name}"
 
