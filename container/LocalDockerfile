@@ -8,6 +8,7 @@ ARG LOCAL_GID
 ARG LOCAL_GIDS
 ARG LOCAL_GNAMES
 ARG SEP_DIR
+ARG LOCAL_HOME
 
 # Use bash for more scripting features
 SHELL ["/bin/bash", "-c"]
@@ -16,6 +17,8 @@ USER root
 # Install more packages for experiments/local needs
 # Uncomment follow line and add more packages
 #RUN apt-get install -y libssl-dev
+# Needed for ssh behind proxy
+RUN apt-get install -y netcat
 
 RUN groupadd -g $LOCAL_GID runner 
 # Create /tmp/groups to store the group names to add to runner
@@ -45,6 +48,9 @@ USER runner
 WORKDIR /home/runner
 ENV USER=runner
 ENV ICE_CMPOPTS_PATH=/share/uiuc-compiler-opts/install
+COPY --chown=runner ssh.tar.gz /home/runner/ssh.tar.gz
+RUN tar xvfz ssh.tar.gz
+
 #USER root
 #ENTRYPOINT /opt/intel/sep/sepdk/src/insmod-sep -g docker && su runner && /opt/intel/sep/sepdk/src/rmmod-sep
 
