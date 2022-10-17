@@ -1,4 +1,4 @@
-# QaaS Scripts
+# Lore mutator Scripts
 Scripts for running mutator for lore codelets
 
 ## Installation
