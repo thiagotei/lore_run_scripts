@@ -48,7 +48,7 @@ def saveenvvars(se, lfname):
     return retinfo
 
 def main(): 
-    parser = argparse.ArgumentParser()
+    parser = argarse.ArgumentParser()
     cmdGroup = parser.add_mutually_exclusive_group(required=True)
     cmdGroup.add_argument('--summarize', help="explore and summarize database", action="store_true")
     cmdGroup.add_argument('--analyze', help="summarize data", metavar='SUMMARIZED_CSV', dest="in_csv_file")

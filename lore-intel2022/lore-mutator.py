@@ -1,26 +1,25 @@
 #!/usr/bin/env python
 import datetime
 import os
-import stat
 import shutil
 import re
 import argparse
 import subprocess
 import multiprocessing
-from Cheetah.Template import Template
 import signal
 import json
 from json import JSONEncoder
+from fdo_lib import LocusRunner
 
 script_dir=os.path.dirname(os.path.realpath(__file__))
 template_dir=os.path.join(script_dir, 'templates')
 
-def instantiate_template(template_file, names, out_dir, outfile_name):
-    scop_template = Template.compile(file=os.path.join(template_dir, template_file))
-    scop_def = scop_template(searchList=[names])
-    full_filename=os.path.join(out_dir, outfile_name)
-    print(scop_def, file=open(full_filename, 'w'))
-    return full_filename
+# def instantiate_template(template_file, names, out_dir, outfile_name):
+#     scop_template = Template.compile(file=os.path.join(template_dir, template_file))
+#     scop_def = scop_template(searchList=[names])
+#     full_filename=os.path.join(out_dir, outfile_name)
+#     print(scop_def, file=open(full_filename, 'w'))
+#     return full_filename
 
 # Execution scheme:
 # 
@@ -36,22 +35,112 @@ def instantiate_template(template_file, names, out_dir, outfile_name):
 #   cp <file>.iceorig to <file> to restore it for next steps of search
 # after all is done
 #   mv <file>.orig <file>
-def run(dbfile, compiler, vec_mode, full_src_file):
-    run_dir = os.path.dirname(full_src_file)
-    src_file = os.path.basename(full_src_file)
+def run(helper, full_src_file):
+    helper.set_full_src(full_src_file)
 
-    num_cores = multiprocessing.cpu_count()
-    old_layout = os.path.split(run_dir)[1] == 'extractedLoops'
+    helper.exec_locus()
 
-    iceorig_file, locus_run_cmd, dbfile = generate_locus_file_and_scripts(dbfile, run_dir, 
-        compiler, vec_mode, src_file, num_cores, old_layout)
+# def exec_locus(helper):
+#     helper.setup_locus_run_dir()
 
-    #full_src_file=os.path.join(run_dir, src_file0)
-    restore_src_file=src_file + '.orig'
-    full_iceorig_file=os.path.join(run_dir, iceorig_file)
+#     helper.set_target()
+
+#     iceorig_file, locus_run_cmd = helper.generate_locus_file_and_scripts()
+
+#     #full_src_file=os.path.join(run_dir, src_file0)
+#     run_locus(helper.locus_run_dir, helper.env, helper.full_src_file, iceorig_file, locus_run_cmd, helper)
+
+class LoreLocusRunner(LocusRunner):
+    def __init__(self, run_dir, compiler, vec_mode):
+        super().__init__()
+        self.compiler = compiler
+        self.vec_mode = vec_mode
+        self.run_dir = run_dir
+
+    def set_full_src(self, full_src_file):
+        self.full_src_file = full_src_file
+        self.src_dir = os.path.dirname(full_src_file)
+        self.src_file = os.path.basename(full_src_file)
+        self.num_cores = multiprocessing.cpu_count()
+        self.old_layout = os.path.split(self.src_dir)[1] == 'extractedLoops'
+
+    def set_env(self, env):
+        self.env = env
+        
+    def insert_locus_pragma(self, full_src_file):
+        insert_locus_pragma(full_src_file, self.old_layout)
+
+    def set_locus_env(self, env):
+        env['LORE_CC_VERSION'] = subprocess.run([self.compiler, '--version'], capture_output=True, text=True).stdout.split('\n')[0]
+        env['LORE_CC'] = self.compiler
+        env['LORE_CXX'] = self.compiler
+
+    # def generate_locus_command(self, dbfile, src_file, locus_outfile_suffix, timing_fn_name, timing_script_file, ntests):
+    #     locus_run_cmd, self.locus_file = \
+    #         generate_locus_run_cmd(dbfile, src_file, self.suffixinfo, locus_outfile_suffix, timing_fn_name, timing_script_file, ntests, self.preproc_folders)
+    #     return locus_run_cmd
+
+    def setup_dep_files(self, full_src_file):
+        pass
+
+    def setup_locus_run_dir(self):
+        pass
+
+    def finalize_locus_scripts_names(self, names):
+        timing_fn_name='getTiming' if self.old_layout else 'getTimingNew'
+        return timing_fn_name
+
+    @property
+    def build_cmd(self):
+        return f"make CC={self.compiler} CCFAMILY={self.compiler} ./{self.exe_file}"
+
+    @property
+    def run_cmd(self):
+        return f"LD_LIBRARY_PATH=../../../../../common:../../../../../cape-experiment-scripts/utils/codeletProbe:$LD_LIBRARY_PATH taskset -c {self.num_cores-1} ./{self.exe_file} ../input 100"
+
+    @property
+    def exe_file(self):
+        return self.codelet_name+"."+self.vec_mode
+
+    @property
+    def codelet_name(self):
+        return re.sub('_loop\.c$','', self.src_file) if self.old_layout else re.sub('_loop\.c\.0\.c$','', self.src_file)
+
+    def set_target(self):
+        assert self.full_src_file
+        self.set_env(os.environ.copy())
+
+    # Locus run directory is the source directory
+    @property
+    def locus_run_dir(self):
+        return self.src_dir
+
+    @property
+    def preproc_folders(self):
+        return []
+
+    # Return the suffix info for Locus runs
+    @property
+    def suffixinfo(self):
+        return self.codelet_name 
+
+    
+# def run_locus(compiler, full_src_file, run_dir, old_layout, iceorig_file, locus_run_cmd, my_env):
+#     full_restore_src_file=full_src_file + '.orig'
+#     shutil.copy2(full_src_file, full_restore_src_file) # save restore file
+
+#     insert_locus_pragma(full_src_file, old_layout)
+#     # full_src_file now have ICE pragma instead
+#     # save to iceorig file.  Note this file will be used by build_cmd scrpt to restore it after each Locus search step
+#     full_iceorig_file=os.path.join(run_dir, iceorig_file)
+#     shutil.copy2(full_src_file, full_iceorig_file) 
+
+#     set_locus_env(compiler, my_env)
+#     subprocess.run(locus_run_cmd, shell=True, cwd=run_dir, env=my_env)
+#     shutil.copy2(full_restore_src_file, full_src_file)
 
 
-    shutil.copy2(full_src_file, os.path.join(run_dir, restore_src_file)) # save restore file
+def insert_locus_pragma(full_src_file, old_layout):
     with open(full_src_file, 'r') as rd:
         lines = rd.readlines()
     # change #pragma scop to ICE pragma
@@ -82,59 +171,35 @@ def run(dbfile, compiler, vec_mode, full_src_file):
                 visited_begin_pragma_scop = False
             line = re.sub('#pragma endscop', '', line)
             wr.write(line)
-    # full_src_file now have ICE pragma instead
-    # save to iceorig file.  Note this file will be used by build_cmd scrpt to restore it after each Locus search step
-    shutil.copy2(full_src_file, full_iceorig_file) 
 
-    my_env=os.environ.copy()
-    my_env['LORE_CC_VERSION'] = subprocess.run([compiler, '--version'], capture_output=True, text=True).stdout.split('\n')[0]
-    my_env['LORE_CC'] = compiler
-    my_env['LORE_CXX'] = compiler
-    subprocess.run(locus_run_cmd, shell=True, cwd=run_dir, env=my_env)
-    shutil.copy2(os.path.join(run_dir, restore_src_file), full_src_file) 
+# def generate_locus_file_and_scripts(helper):
+#     run_cmd_sh_file, names = generate_run_cmd_sh(helper.src_dir, helper.run_cmd)
 
-def generate_locus_file_and_scripts(dbfile, run_dir, compiler, vec_mode, src_file, num_cores, old_layout):
-    #src_file='bt.c_compute_rhs_line1892_loop.c'
-    #src_file='bt.c_compute_rhs_line1907_loop.c'
-    iceorig_file=src_file+'.iceorig'
-    locus_outfile_suffix='.opt'
-    opt_file=re.sub('\.c$',f'{locus_outfile_suffix}.c', src_file)
-    codelet_name=re.sub('_loop\.c$','', src_file) if old_layout else re.sub('_loop\.c\.0\.c$','', src_file)
-    exe_file=codelet_name+"."+vec_mode
-    build_cmd_sh_file='buildcmd.sh'
-    run_cmd_sh_file='runcmd.sh'
-    timing_script_file='loreTiming.py'
-    timing_fn_name='getTiming' if old_layout else 'getTimingNew'
+#     iceorig_file, locus_outfile_suffix, build_cmd_sh_file = \
+#         generate_build_cmd_sh(names, helper.src_dir, helper.src_file, helper.build_cmd, helper.exe_file)
 
-    # Names for template instantiation
-    names = {
-        "src_file": src_file, "iceorig_file": iceorig_file, "opt_file": opt_file, "exe_file": exe_file, 
-        "build_cmd_sh": build_cmd_sh_file, "run_cmd_sh": run_cmd_sh_file,
-        "build_cmd": f"make CC={compiler} CCFAMILY={compiler} ./{exe_file}",
-        "run_cmd": f"taskset -c {num_cores-1} ./{exe_file} ../input 100",
-        "orig_build_type_name": "orig", "opt_build_type_name": "opt",
-        "timing_script_file": timing_script_file, "timing_fn_name": timing_fn_name
-    }
+#     #timing_script_file = generate_timing_and_locus_scripts(names, run_dir, build_cmd_sh_file, run_cmd_sh_file, timing_fn_name)
+#     timing_fn_name = helper.finalize_locus_scripts_names(names)
+#     timing_script_file = generate_timing_and_locus_scripts(names, helper.src_dir, build_cmd_sh_file, run_cmd_sh_file, timing_fn_name)
+#     #engine='exhaustive'
 
-    instantiate_template('scop.locus.template', names, run_dir,"scop.locus")
-    full_build_cmd_sh_file = instantiate_template(build_cmd_sh_file+'.template', names, run_dir, build_cmd_sh_file)
-    full_run_cmd_sh_file = instantiate_template(run_cmd_sh_file+'.template', names, run_dir, run_cmd_sh_file)
-    os.chmod(full_build_cmd_sh_file, stat.S_IRWXU)
-    os.chmod(full_run_cmd_sh_file, stat.S_IRWXU)
-    instantiate_template(timing_script_file+'.template', names, run_dir, timing_script_file)
+#     helper.setup_dep_files(helper.src_file)
 
-    # Locus will invoke build_cmd script and that script will make use of full_iceorig_file to restore back to full_src_file
-    #engine='exhaustive'
-    engine='opentuner'
-    ntests=500
-    #ntests=50
-    locus_run_cmd = [f'ice-locus-{engine}.py --database {dbfile} -f {src_file} '
-                    f'-t scop.locus -o suffix --search --ntests {ntests} --tfunc {timing_script_file}:{timing_fn_name} '
-                    f'--suffixinfo {codelet_name}  --equery --no-applyDFAOpt --suffix {locus_outfile_suffix} --debug' ]
+#     ntests=500
+#     #ntests=50
+#     ntests=5
+#     #locus_run_cmd, _ = generate_locus_run_cmd(dbfile, src_file, codelet_name, locus_outfile_suffix, timing_fn_name, timing_script_file, ntests)
+#     locus_run_cmd = helper.generate_locus_command(helper.db_file, helper.src_file, locus_outfile_suffix, timing_fn_name, timing_script_file, ntests)
                     
-    # returning iceorig_file to be restored by build_cmd script after each Locus search step
-    # Also return locus_run_cmd to be used
-    return iceorig_file, locus_run_cmd, dbfile 
+#     # returning iceorig_file to be restored by build_cmd script after each Locus search step
+#     # Also return locus_run_cmd to be used
+#     return iceorig_file, locus_run_cmd
+
+# def generate_run_script(run_dir, num_cores, exe_file):
+#     run_cmd = f"LD_LIBRARY_PATH=../../../../../common:../../../../../cape-experiment-scripts/utils/codeletProbe:$LD_LIBRARY_PATH taskset -c {num_cores-1} ./{exe_file} ../input 100"
+
+#     run_cmd_sh_file, names = generate_run_cmd_sh(run_dir, run_cmd)
+#     return run_cmd_sh_file,names
 
 def handler(signum, frame):
     print ('\nPlease press ctrl-C to stop the run to be resumed later')
@@ -177,7 +242,8 @@ def main():
     os.makedirs(run_dir, exist_ok=True)
 
     # Will be created by Locus
-    dbfile=os.path.join(run_dir,'lore-locus.db')
+    helper = LoreLocusRunner(run_dir, args.compiler, args.vec_mode)
+    #dbfile=os.path.join(run_dir,'lore-locus.db')
 
     if args.add_skip_codelet:
         cur_run_state_dict['skipped'].append(args.add_skip_codelet)
@@ -191,7 +257,7 @@ def main():
         print(f"Finished codelets: {cur_run_state_dict['finished']}")
         print(f"Skipping codelets: {cur_run_state_dict['skipped']}")
         print(f"In progress codelets: {cur_run_state_dict['in_progress']}")
-        print_state(cur_run_state_dict, dbfile)
+        print_state(cur_run_state_dict, helper.dbfile)
         return
 
     starttime = datetime.datetime.now()
@@ -213,12 +279,12 @@ def main():
                 # Clean up previous partial results
                 cleanup_run(trimmed_loop_src_file)
             cur_run_state_dict['in_progress'] = trimmed_loop_src_file
-            run(dbfile, args.compiler, args.vec_mode, trimmed_loop_src_file)
+            run(helper, trimmed_loop_src_file)
             cur_run_state_dict['in_progress'] = None
             cur_run_state_dict['finished'].append(trimmed_loop_src_file)
         # Finished so remove the key
         print(f'Finished all runs')
-        log(mutator_dir, f'Finished run for {key} saved to {dbfile}')
+        log(mutator_dir, f'Finished run for {key} saved to {helper.db_file}')
         for skipped_loop in cur_run_state_dict['skipped']:
             log(mutator_dir, f'\tSkipped:{skipped_loop}')
 
@@ -229,7 +295,7 @@ def main():
     endtime = datetime.datetime.now()
     cur_run_state_dict['start_end_time'].append((starttime, endtime))
 
-    print_state(cur_run_state_dict, dbfile)
+    print_state(cur_run_state_dict, helper.db_file)
     # Following will not save the cur_run_state_dict if the run has been finished as
     # it was popped already.
     save_state(mutator_dir, run_state_dict)
